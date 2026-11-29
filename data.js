@@ -221,15 +221,15 @@ const FIT_DATA = {
       { ex: "lat_pulldown", sets: 2, weight: 45, reps: [9, 8], rir: 2 },
       { ex: "incline_flye", sets: 3, weight: 12.5, reps: [10, 10], rir: 2 }
     ]},
-    { date: "2026-11-30", title: "Day 1 胸+背", note: "新框架首周（周二/周四休）；胸背距周日已1天但推类强度可控，史密斯以RIR2收口", exercises: [
+    { date: "2026-11-30", title: "休息", rest: true, note: "周日刚练胸背（教练交叉检查纠错）：本课顺延至周二，间隔55h" },
+    { date: "2026-12-01", title: "Day 1 胸+背", note: "从周一顺延（周日胸背后55h）；史密斯以RIR2收口", exercises: [
       { ex: "smith_incline", sets: 3, weight: 25, reps: [8, 7], rir: 2, note: "延续目标：三组RIR全部做成2" },
       { ex: "db_row", sets: 3, weight: 25, reps: [12, 10], rir: 2, note: "客户馆25kg；建议用助力带——左手握力已两次先于背部力竭" },
       { ex: "db_incline_press", sets: 3, weight: 22.5, reps: [10, 8], rir: 2, note: "第三组可自然回落到20kg做10次（双顶组+回落组结构）" },
       { ex: "lat_pulldown", sets: 3, weight: 45, reps: [9, 8], rir: 2 },
       { ex: "straight_arm_pulldown", sets: 2, weight: 35, reps: [12, 12], rir: 2 }
     ]},
-    { date: "2026-12-01", title: "休息", rest: true, note: "" },
-    { date: "2026-12-02", title: "腿日（140全RIR2巩固）", note: "哈克目标：四组140全部RIR2；达成后下周谈142.5-145", exercises: [
+    { date: "2026-12-02", title: "腿日（140全RIR2巩固）", note: "距周六深蹲103h；哈克目标：四组140全部RIR2，达成后下周谈142.5-145", exercises: [
       { ex: "hack_squat", sets: 4, weight: 140, reps: [10, 8], rir: 2, note: "上上周三组RIR2+一组未做：本周补齐第四组" },
       { ex: "db_rdl", sets: 3, weight: 15, reps: [15, 12], rir: 2, note: "15×15已成立：目标三组均匀15次" },
       { ex: "leg_ext", sets: 2, weight: 40, reps: [12, 10], rir: 2 },

@@ -232,7 +232,7 @@
   <button data-tab="daily"><span class="ico">☀</span>日常</button>
 </div></nav>
 
-<script src="data.js?v=2026-11-29"></script>
+<script src="data.js?v=2026-11-29b"></script>
 <script>
 "use strict";
 /* ===== 存储 ===== */
@@ -1078,11 +1078,11 @@ function renderDaily() {
     <div class="switch"><div class="t">体重 <span class="sub">kg</span></div>
       <input type="number" id="d-weight" step="0.1" inputmode="decimal" style="width:110px" value="${d.weight ?? ""}" placeholder="–"></div>
     <div class="switch"><div class="t">睡眠 <span class="sub">小时</span></div>
-      <div class="step"><button data-a="dl-dec" data-f="sleep">−</button><div class="val" style="min-width:52px">${d.sleep ?? "–"}</div><button data-a="dl-inc" data-f="sleep">＋</button></div></div>
+      <div class="step"><button data-a="dl-dec" data-f="sleep">−</button><div class="val" style="min-width:52px">${d.sleep ?? 8}</div><button data-a="dl-inc" data-f="sleep">＋</button></div></div>
     <div class="switch"><div class="t">饮水 <span class="sub">L</span></div>
       <div class="step"><button data-a="dl-dec" data-f="water">−</button><div class="val" style="min-width:52px">${d.water ?? "–"}</div><button data-a="dl-inc" data-f="water">＋</button></div></div>
-    <div class="switch"><div class="t">蛋白粉</div><button class="sw ${d.whey ? "on" : ""}" data-a="dl-toggle" data-f="whey" aria-label="蛋白粉"></button></div>
-    <div class="switch"><div class="t">肌酸 5g</div><button class="sw ${d.creatine ? "on" : ""}" data-a="dl-toggle" data-f="creatine" aria-label="肌酸"></button></div>
+    <div class="switch"><div class="t">蛋白粉</div><button class="sw ${(d.whey ?? true) ? "on" : ""}" data-a="dl-toggle" data-f="whey" aria-label="蛋白粉"></button></div>
+    <div class="switch"><div class="t">肌酸 5g</div><button class="sw ${(d.creatine ?? true) ? "on" : ""}" data-a="dl-toggle" data-f="creatine" aria-label="肌酸"></button></div>
     <div style="margin-top:6px"><textarea id="d-note" placeholder="身体感受/咳嗽/手腕/腰/特殊情况…">${esc(d.note || "")}</textarea></div>
     <button class="btn btn-primary btn-block" style="margin-top:10px" data-a="dl-save">保存今日</button>
   </div>`;
