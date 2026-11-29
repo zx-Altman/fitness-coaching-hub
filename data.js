@@ -220,6 +220,41 @@ const FIT_DATA = {
       { ex: "db_row", sets: 4, weight: 45, reps: [12, 10], rir: 2, note: "凳上支撑单臂划船45kg" },
       { ex: "lat_pulldown", sets: 2, weight: 45, reps: [9, 8], rir: 2 },
       { ex: "incline_flye", sets: 3, weight: 12.5, reps: [10, 10], rir: 2 }
+    ]},
+    { date: "2026-11-30", title: "Day 1 胸+背", note: "新框架首周（周二/周四休）；胸背距周日已1天但推类强度可控，史密斯以RIR2收口", exercises: [
+      { ex: "smith_incline", sets: 3, weight: 25, reps: [8, 7], rir: 2, note: "延续目标：三组RIR全部做成2" },
+      { ex: "db_row", sets: 3, weight: 25, reps: [12, 10], rir: 2, note: "客户馆25kg；建议用助力带——左手握力已两次先于背部力竭" },
+      { ex: "db_incline_press", sets: 3, weight: 22.5, reps: [10, 8], rir: 2, note: "第三组可自然回落到20kg做10次（双顶组+回落组结构）" },
+      { ex: "lat_pulldown", sets: 3, weight: 45, reps: [9, 8], rir: 2 },
+      { ex: "straight_arm_pulldown", sets: 2, weight: 35, reps: [12, 12], rir: 2 }
+    ]},
+    { date: "2026-12-01", title: "休息", rest: true, note: "" },
+    { date: "2026-12-02", title: "腿日（140全RIR2巩固）", note: "哈克目标：四组140全部RIR2；达成后下周谈142.5-145", exercises: [
+      { ex: "hack_squat", sets: 4, weight: 140, reps: [10, 8], rir: 2, note: "上上周三组RIR2+一组未做：本周补齐第四组" },
+      { ex: "db_rdl", sets: 3, weight: 15, reps: [15, 12], rir: 2, note: "15×15已成立：目标三组均匀15次" },
+      { ex: "leg_ext", sets: 2, weight: 40, reps: [12, 10], rir: 2 },
+      { ex: "calf_raise", sets: 3, weight: 15, reps: [20, 15], rir: 2 },
+      { ex: "lying_leg_raise", sets: 2, weight: 0, reps: [15, 15], rir: 2, note: "收尾" }
+    ]},
+    { date: "2026-12-03", title: "休息", rest: true, note: "" },
+    { date: "2026-12-04", title: "Day 4 肩+手臂（双顶组+回落组）", note: "推举处方结构改革：前两组承载渐进，第三组只承载容量", exercises: [
+      { ex: "db_shoulder_press", sets: 3, weight: 22.5, reps: [8, 8], rir: 1, note: "第1组RIR2、第2组RIR1，第3组降20kg×10 RIR2（回落组）" },
+      { ex: "lateral_raise", sets: 4, weight: 10, reps: [16, 14], rir: 1, note: "10kg次数做满后再战12.5" },
+      { ex: "reverse_pec_deck", sets: 3, weight: 40, reps: [13, 12], rir: 1 },
+      { ex: "pushdown", sets: 2, weight: 40, reps: [10, 10], rir: 1, note: "护肘维持2组" },
+      { ex: "db_curl", sets: 3, weight: 12.5, reps: [10, 8], rir: 1 }
+    ]},
+    { date: "2026-12-05", title: "自由深蹲（75kg全RIR2巩固）", note: "上周75×9 RIR2开局的巩固课；热身：空杆×12 → 50×8 → 65×5", exercises: [
+      { ex: "back_squat", sets: 4, weight: 75, reps: [8, 8], rir: 2, note: "目标四组全部RIR2（上周2/1/1/1）；组休3分钟；达成后下周77.5" },
+      { ex: "leg_curl", sets: 3, weight: 45, reps: [12, 10], rir: 2, note: "周末馆基准" },
+      { ex: "calf_raise", sets: 2, weight: 12.5, reps: [15, 15], rir: 2 }
+    ]},
+    { date: "2026-12-06", title: "卧推主项回归 + Spoto降为辅助", note: "结构调整：正常平板卧推回归主项（直接服务70kg+目标），Spoto降为辅助项。热身：空杆×15 → 40×8 → 50×5 → 60×3", exercises: [
+      { ex: "flat_bench", sets: 3, weight: 67.5, reps: [5, 4], rir: 1, note: "正常卧推（触胸即起）：主项，斗牛犬握法护腕" },
+      { ex: "spoto_press", sets: 2, weight: 60, reps: [5, 5], rir: 2, note: "降为辅助：停顿版只做2组，维持底部力量" },
+      { ex: "db_row", sets: 3, weight: 25, reps: [15, 12], rir: 2, note: "周末馆哑铃上限25kg：走次数渐进（12→15）；可用助力带" },
+      { ex: "lat_pulldown", sets: 2, weight: 40, reps: [10, 9], rir: 2, note: "周末馆下拉机与客户馆不同基准：从40重新标定" },
+      { ex: "incline_flye", sets: 3, weight: 12.5, reps: [10, 10], rir: 2 }
     ]}
   ],
 

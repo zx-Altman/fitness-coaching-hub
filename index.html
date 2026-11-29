@@ -232,7 +232,7 @@
   <button data-tab="daily"><span class="ico">☀</span>日常</button>
 </div></nav>
 
-<script src="data.js?v=2026-11-25"></script>
+<script src="data.js?v=2026-11-29"></script>
 <script>
 "use strict";
 /* ===== 存储 ===== */
@@ -695,6 +695,15 @@ async function testGitHubToken(token) {
 }
 
 function finishSession() {
+  // 漏填提醒：有未填RIR的组或整动作未记录时，先确认再完成
+  const noRir = active.entries.reduce((n, e) => n + e.sets.filter(s => s.reps > 0 && s.rir == null).length, 0);
+  const emptyEx = active.entries.filter(e => !e.sets.some(s => s.reps > 0)).length;
+  if (noRir || emptyEx) {
+    const parts = [];
+    if (noRir) parts.push(noRir + " 组未填 RIR");
+    if (emptyEx) parts.push(emptyEx + " 个动作没有任何组记录");
+    if (!confirm("注意：" + parts.join("，") + "——是漏填了吗？\n点「确定」直接完成，点「取消」回去补记。")) return;
+  }
   const cleaned = active.entries
     .map(e => ({ ex: e.ex, sets: e.sets.filter(s => s.reps > 0) }))
     .filter(e => e.sets.length);
