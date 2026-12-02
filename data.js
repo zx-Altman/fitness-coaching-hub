@@ -229,15 +229,15 @@ const FIT_DATA = {
       { ex: "calf_raise", sets: 3, weight: 15, reps: [20, 15], rir: 2 },
       { ex: "lying_leg_raise", sets: 2, weight: 0, reps: [15, 15], rir: 2, note: "收尾" }
     ]},
-    { date: "2026-12-02", title: "Day 1 胸+背", note: "与周二腿对调：距周日卧推79h，DOMS应消；史密斯以RIR2收口", exercises: [
+    { date: "2026-12-02", title: "病假停训", rest: true, note: "咽痒咳嗽+低热感+同事甲流爆发：全面停训至症状清零后24-48h；本周后续课每日评估" },
+    { date: "2026-12-03", title: "Day 1 胸+背（待定）", note: "原12-02课：仅当症状完全清零满24h才执行，否则继续顺延；回归首练RIR放宽到2-3", exercises: [
       { ex: "smith_incline", sets: 3, weight: 25, reps: [8, 7], rir: 2, note: "延续目标：三组RIR全部做成2" },
       { ex: "db_row", sets: 3, weight: 25, reps: [12, 10], rir: 2, note: "客户馆25kg；用助力带——左手握力已两次先于背部力竭" },
       { ex: "db_incline_press", sets: 3, weight: 22.5, reps: [10, 8], rir: 2, note: "第三组可自然回落到20kg做10次（双顶组+回落组结构）" },
       { ex: "lat_pulldown", sets: 3, weight: 45, reps: [9, 8], rir: 2 },
       { ex: "straight_arm_pulldown", sets: 2, weight: 35, reps: [12, 12], rir: 2 }
     ]},
-    { date: "2026-12-03", title: "休息", rest: true, note: "" },
-    { date: "2026-12-04", title: "Day 4 肩+手臂（双顶组+回落组）", note: "推举处方结构改革：前两组承载渐进，第三组只承载容量", exercises: [
+    { date: "2026-12-04", title: "Day 4 肩+手臂（双顶组+回落组）", note: "推举处方结构改革：前两组承载渐进，第三组只承载容量；病愈条件同前", exercises: [
       { ex: "db_shoulder_press", sets: 3, weight: 22.5, reps: [8, 8], rir: 1, note: "第1组RIR2、第2组RIR1，第3组降20kg×10 RIR2（回落组）" },
       { ex: "lateral_raise", sets: 4, weight: 10, reps: [16, 14], rir: 1, note: "10kg次数做满后再战12.5" },
       { ex: "reverse_pec_deck", sets: 3, weight: 40, reps: [13, 12], rir: 1 },
