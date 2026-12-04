@@ -232,17 +232,11 @@ const FIT_DATA = {
     { date: "2026-12-02", title: "病假停训", rest: true, note: "咽痒咳嗽+低热感+同事甲流爆发：全面停训至症状清零后24-48h；本周后续课每日评估" },
     { date: "2026-12-03", title: "病假休养", rest: true, note: "晨温37°C退烧但咳嗽+头沉未清：停训继续，症状清零后24-48h才回归" },
     { date: "2026-12-04", title: "病假休养（预计）", rest: true, note: "咳嗽+头沉尾巴清零中；胸背课顺延至下周一（随周报上线新周期）" },
-    { date: "2026-12-05", title: "自由深蹲（病愈回归版）", note: "回归首练兼75巩固课：仅当周五前症状完全清零满24h；热身：空杆×12 → 50×8 → 65×5；感觉重直接回70kg不硬撑", exercises: [
+    { date: "2026-12-05", title: "病假休养", rest: true, note: "周五症状未清零（咳嗽白痰+头沉+偶发恶心），周六不回归" },
+    { date: "2026-12-06", title: "自由深蹲（病愈回归版·待定）", note: "仅当周六全天症状清零才执行；否则顺延周一。热身：空杆×12 → 50×8 → 65×5；感觉重直接回70kg不硬撑", exercises: [
       { ex: "back_squat", sets: 4, weight: 75, reps: [8, 8], rir: 2, note: "RIR放宽到2-3；上周2/1/1/1，这次目标全RIR2；组休3分钟" },
       { ex: "leg_curl", sets: 3, weight: 45, reps: [12, 10], rir: 2, note: "周末馆基准" },
       { ex: "calf_raise", sets: 2, weight: 12.5, reps: [15, 15], rir: 2 }
-    ]},
-    { date: "2026-12-06", title: "卧推主项回归 + Spoto降为辅助", note: "结构调整：正常平板卧推回归主项（直接服务70kg+目标），Spoto降为辅助项。热身：空杆×15 → 40×8 → 50×5 → 60×3", exercises: [
-      { ex: "flat_bench", sets: 3, weight: 67.5, reps: [5, 4], rir: 1, note: "正常卧推（触胸即起）：主项，斗牛犬握法护腕" },
-      { ex: "spoto_press", sets: 2, weight: 60, reps: [5, 5], rir: 2, note: "降为辅助：停顿版只做2组，维持底部力量" },
-      { ex: "db_row", sets: 3, weight: 25, reps: [15, 12], rir: 2, note: "周末馆哑铃上限25kg：走次数渐进（12→15）；可用助力带" },
-      { ex: "lat_pulldown", sets: 2, weight: 40, reps: [10, 9], rir: 2, note: "周末馆下拉机与客户馆不同基准：从40重新标定" },
-      { ex: "incline_flye", sets: 3, weight: 12.5, reps: [10, 10], rir: 2 }
     ]}
   ],
 
