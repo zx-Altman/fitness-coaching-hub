@@ -1,0 +1,140 @@
+{
+  "id": 1796728300423,
+  "date": "2026-12-08",
+  "title": "胸背回归首练（轻量版）",
+  "startedAt": "18:22",
+  "finishedAt": "19:11",
+  "note": "回归周第一课：重量回落一档、全部RIR3——目标是唤醒动作和血流，不是渐进",
+  "entries": [
+    {
+      "ex": "smith_incline",
+      "sets": [
+        {
+          "w": 20,
+          "reps": 8,
+          "rir": 2,
+          "fail": false,
+          "touched": true
+        },
+        {
+          "w": 22.5,
+          "reps": 8,
+          "rir": 1,
+          "fail": false,
+          "touched": true
+        },
+        {
+          "w": 22.5,
+          "reps": 6,
+          "rir": 0,
+          "fail": false,
+          "touched": true
+        },
+        {
+          "w": 20,
+          "reps": 7,
+          "rir": 0,
+          "fail": false,
+          "touched": true
+        }
+      ]
+    },
+    {
+      "ex": "db_row",
+      "sets": [
+        {
+          "w": 25,
+          "reps": 12,
+          "rir": 1,
+          "fail": false,
+          "touched": true
+        },
+        {
+          "w": 25,
+          "reps": 10,
+          "rir": 2,
+          "fail": false,
+          "touched": true
+        },
+        {
+          "w": 25,
+          "reps": 10,
+          "rir": 1,
+          "fail": false,
+          "touched": true
+        }
+      ]
+    },
+    {
+      "ex": "db_incline_press",
+      "sets": [
+        {
+          "w": 20,
+          "reps": 10,
+          "rir": 1,
+          "fail": false,
+          "touched": true
+        },
+        {
+          "w": 20,
+          "reps": 8,
+          "rir": 1,
+          "fail": false,
+          "touched": true
+        },
+        {
+          "w": 20,
+          "reps": 7,
+          "rir": 0,
+          "fail": false,
+          "touched": true
+        }
+      ]
+    },
+    {
+      "ex": "lat_pulldown",
+      "sets": [
+        {
+          "w": 40,
+          "reps": 10,
+          "rir": 2,
+          "fail": false,
+          "touched": true
+        },
+        {
+          "w": 40,
+          "reps": 8,
+          "rir": 2,
+          "fail": false,
+          "touched": true
+        },
+        {
+          "w": 40,
+          "reps": 3,
+          "rir": 4,
+          "fail": false,
+          "touched": true
+        }
+      ]
+    },
+    {
+      "ex": "straight_arm_pulldown",
+      "sets": [
+        {
+          "w": 35,
+          "reps": 12,
+          "rir": null,
+          "fail": false,
+          "touched": true
+        },
+        {
+          "w": 35,
+          "reps": 12,
+          "rir": null,
+          "fail": false,
+          "touched": true
+        }
+      ]
+    }
+  ]
+}
