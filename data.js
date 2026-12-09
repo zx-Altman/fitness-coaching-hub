@@ -242,9 +242,9 @@ const FIT_DATA = {
       { ex: "lat_pulldown", sets: 3, weight: 40, reps: [10, 9], rir: 3 },
       { ex: "straight_arm_pulldown", sets: 2, weight: 35, reps: [12, 12], rir: 3 }
     ]},
-    { date: "2026-12-09", title: "腿回归版（哈克回落）", note: "距上次腿训已8天：重量从140回落到120，RIR3；两组后状态极好可回130", exercises: [
-      { ex: "hack_squat", sets: 3, weight: 120, reps: [12, 10], rir: 3, note: "回归课只做3组；瓦氏呼吸找回节奏" },
-      { ex: "db_rdl", sets: 3, weight: 15, reps: [15, 12], rir: 3, note: "脊柱中立，离心3秒" },
+    { date: "2026-12-09", title: "腿回归版（RIR优先）", note: "回归课修正版：RIR3是目标，重量是工具。第一组若低于RIR3→立即降一档（-10kg）重做；锚点教训=昨天22.5×8实为RIR1，病后产能比「回落一档」的预算更低", exercises: [
+      { ex: "hack_squat", sets: 3, weight: 120, reps: [12, 10], rir: 3, note: "从120起试：第一组低于RIR3就降110；就3组" },
+      { ex: "db_rdl", sets: 3, weight: 15, reps: [15, 12], rir: 3, note: "脊柱中立，离心3秒；RIR不足降12.5" },
       { ex: "leg_ext", sets: 2, weight: 40, reps: [12, 10], rir: 3 },
       { ex: "calf_raise", sets: 3, weight: 15, reps: [20, 15], rir: 3 },
       { ex: "lying_leg_raise", sets: 2, weight: 0, reps: [15, 15], rir: 3, note: "收尾" }
