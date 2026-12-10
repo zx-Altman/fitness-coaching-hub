@@ -249,14 +249,14 @@ const FIT_DATA = {
       { ex: "calf_raise", sets: 3, weight: 15, reps: [20, 15], rir: 3 },
       { ex: "lying_leg_raise", sets: 2, weight: 0, reps: [15, 15], rir: 3, note: "收尾" }
     ]},
-    { date: "2026-12-10", title: "休息", rest: true, note: "" },
-    { date: "2026-12-11", title: "Day 4 肩+手臂（双顶组+回落组）", note: "回归周第三课，接近正常负荷：推举RIR放宽半档", exercises: [
+    { date: "2026-12-10", title: "Day 4 肩+手臂（双顶组+回落组·提前）", note: "与周五对调（用户定周五休息）；回归周第三课，接近正常负荷：推举RIR放宽半档；练中不适即中止", exercises: [
       { ex: "db_shoulder_press", sets: 3, weight: 22.5, reps: [8, 8], rir: 2, note: "第1组RIR2、第2组RIR1-2，第3组降20kg×10（回落组）" },
       { ex: "lateral_raise", sets: 4, weight: 10, reps: [16, 14], rir: 1, note: "10kg做满次数" },
       { ex: "reverse_pec_deck", sets: 3, weight: 40, reps: [13, 12], rir: 1 },
       { ex: "pushdown", sets: 2, weight: 40, reps: [10, 10], rir: 1, note: "护肘2组" },
       { ex: "db_curl", sets: 3, weight: 12.5, reps: [10, 8], rir: 1 }
     ]},
+    { date: "2026-12-11", title: "休息", rest: true, note: "用户定（肩臂已提前至周四）" },
     { date: "2026-12-12", title: "自由深蹲（75kg病愈回归）", note: "距上次深蹲14天：75kg RIR2-3；热身：空杆×12 → 50×8 → 65×5；感觉重直接回70", exercises: [
       { ex: "back_squat", sets: 4, weight: 75, reps: [8, 8], rir: 2, note: "RIR放宽到2-3，目标四组质量；组休3分钟掐表" },
       { ex: "leg_curl", sets: 3, weight: 45, reps: [12, 10], rir: 2, note: "周末馆基准" },
