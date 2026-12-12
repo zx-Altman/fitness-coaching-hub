@@ -257,18 +257,8 @@ const FIT_DATA = {
       { ex: "db_curl", sets: 3, weight: 12.5, reps: [10, 8], rir: 1 }
     ]},
     { date: "2026-12-11", title: "休息", rest: true, note: "用户定（肩臂已提前至周四）" },
-    { date: "2026-12-12", title: "自由深蹲（75kg病愈回归）", note: "距上次深蹲14天：75kg RIR2-3；热身：空杆×12 → 50×8 → 65×5；感觉重直接回70", exercises: [
-      { ex: "back_squat", sets: 4, weight: 75, reps: [8, 8], rir: 2, note: "RIR放宽到2-3，目标四组质量；组休3分钟掐表" },
-      { ex: "leg_curl", sets: 3, weight: 45, reps: [12, 10], rir: 2, note: "周末馆基准" },
-      { ex: "calf_raise", sets: 2, weight: 12.5, reps: [15, 15], rir: 2 }
-    ]},
-    { date: "2026-12-13", title: "卧推主项回归 + Spoto辅助", note: "距上次卧推14天：67.5kg RIR2；热身：空杆×15 → 40×8 → 50×5 → 60×3", exercises: [
-      { ex: "flat_bench", sets: 3, weight: 67.5, reps: [5, 4], rir: 2, note: "正常卧推主项：感觉重回65；斗牛犬握法护腕" },
-      { ex: "spoto_press", sets: 2, weight: 60, reps: [5, 5], rir: 2, note: "辅助位：停顿版2组" },
-      { ex: "db_row", sets: 3, weight: 25, reps: [15, 12], rir: 2, note: "周末馆25kg上限：次数渐进；助力带" },
-      { ex: "lat_pulldown", sets: 2, weight: 40, reps: [10, 9], rir: 2, note: "周末馆基准40" },
-      { ex: "incline_flye", sets: 3, weight: 12.5, reps: [10, 10], rir: 2 }
-    ]}
+    { date: "2026-12-12", title: "病假停训（第二病程）", rest: true, note: "第二轮感染：清鼻涕+浓绿痰两天+声哑——就医验血常规+CRP；全面停训" },
+    { date: "2026-12-13", title: "病假休养", rest: true, note: "视验血结果定疗程；卧推课无限期顺延" }
   ],
 
   // ===== 历史打卡（种子数据，首次打开自动灌入；此后以手机端为准） =====
