@@ -269,8 +269,8 @@ const FIT_DATA = {
       { ex: "straight_arm_pulldown", sets: 2, weight: 35, reps: [12, 12], rir: 3 }
     ]},
     { date: "2026-12-17", title: "休息", rest: true, note: "" },
-    { date: "2026-12-18", title: "腿回归（器械视新馆而定）", note: "有哈克用哈克120×3 RIR3；无哈克直接自由深蹲70×8 RIR3×3（有保护架）；RDL照常", exercises: [
-      { ex: "hack_squat", sets: 3, weight: 120, reps: [12, 10], rir: 3, note: "若无哈克机：换back_squat 70kg×8 RIR3×3" },
+    { date: "2026-12-18", title: "腿回归（自由深蹲主项版）", note: "器械按全有处理：自由深蹲回主位（哈克与史密斯同属旧环境妥协产物，降为辅助）。热身：空杆×12 → 50×8 → 65×5；保护销设深蹲架", exercises: [
+      { ex: "back_squat", sets: 3, weight: 70, reps: [8, 8], rir: 3, note: "回归课RIR3：找回瓦式呼吸与深度；第一组低于RIR3降65" },
       { ex: "db_rdl", sets: 3, weight: 15, reps: [15, 12], rir: 3, note: "脊柱中立，离心3秒" },
       { ex: "leg_ext", sets: 2, weight: 40, reps: [12, 10], rir: 3 },
       { ex: "calf_raise", sets: 3, weight: 15, reps: [20, 15], rir: 3 }
