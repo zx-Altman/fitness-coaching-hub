@@ -239,7 +239,7 @@ const FIT_DATA = {
       { ex: "smith_incline", sets: 3, weight: 22.5, reps: [8, 7], rir: 3, note: "从25回落一档；停顿版照做，RIR3收口" },
       { ex: "db_row", sets: 3, weight: 25, reps: [12, 10], rir: 3, note: "用助力带" },
       { ex: "db_incline_press", sets: 3, weight: 20, reps: [10, 8], rir: 3 },
-      { ex: "lat_pulldown", sets: 3, weight: 40, reps: [10, 9], rir: 3 },
+      { ex: "pullup", sets: 3, weight: 0, reps: [8, 8], rir: 3, note: "引体回归常驻位：做到还能再拉3个即停；次数做满后下周起负重" },
       { ex: "straight_arm_pulldown", sets: 2, weight: 35, reps: [12, 12], rir: 3 }
     ]},
     { date: "2026-12-09", title: "腿回归版（RIR优先）", note: "回归课修正版：RIR3是目标，重量是工具。第一组若低于RIR3→立即降一档（-10kg）重做；锚点教训=昨天22.5×8实为RIR1，病后产能比「回落一档」的预算更低", exercises: [
@@ -262,11 +262,11 @@ const FIT_DATA = {
     { date: "2026-12-14", title: "病假休养", rest: true, note: "第二病程恢复中：仅剩轻咳+鼻涕" },
     { date: "2026-12-15", title: "休养+可选轻活动", rest: true, note: "症状未清零不回归；可轻投篮30-40分钟或散步（不跳不冲）；待确认抗生素服用状态" },
     { date: "2026-12-16", title: "回归待定日", rest: true, note: "若周二症状清零满24h：周三为回归首练日（办周卡+踩点器械）" },
-    { date: "2026-12-17", title: "胸背回归首练（轻量版）·新馆首日", note: "办周卡；先花5分钟踩点：深蹲架/卧推架/哈克/腿弯举/下拉/绳索——清单报教练。RIR3起步，重量回落一档", exercises: [
-      { ex: "smith_incline", sets: 3, weight: 22.5, reps: [8, 7], rir: 3, note: "若新馆无史密斯：换上斜哑铃卧推20kg" },
+    { date: "2026-12-17", title: "胸背回归首练（自由卧推版）·新馆首日", note: "环境升级：正常馆自由架常备，自由卧推回归主项位，史密斯降为变式。RIR3回归课；保护销设在胸口高度", exercises: [
+      { ex: "flat_bench", sets: 3, weight: 60, reps: [6, 6], rir: 3, note: "热身：空杆×15→40×8→50×5；60kg RIR3找回杠轨；保护销胸口高度" },
       { ex: "db_row", sets: 3, weight: 25, reps: [12, 10], rir: 3, note: "助力带" },
-      { ex: "db_incline_press", sets: 3, weight: 20, reps: [10, 8], rir: 3 },
-      { ex: "lat_pulldown", sets: 3, weight: 40, reps: [10, 9], rir: 3 },
+      { ex: "db_incline_press", sets: 3, weight: 20, reps: [10, 8], rir: 3, note: "上斜刺激保留，哑铃版" },
+      { ex: "pullup", sets: 3, weight: 0, reps: [8, 8], rir: 3, note: "引体回归常驻位：做到还能再拉3个即停；次数做满后下周起负重" },
       { ex: "straight_arm_pulldown", sets: 2, weight: 35, reps: [12, 12], rir: 3 }
     ]},
     { date: "2026-12-18", title: "休息", rest: true, note: "" },
