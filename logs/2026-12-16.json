@@ -1,0 +1,133 @@
+{
+  "id": 1797394970902,
+  "date": "2026-12-16",
+  "title": "胸背回归首练（自由卧推版）·新馆首日",
+  "startedAt": "11:46",
+  "finishedAt": "12:22",
+  "note": "环境升级：正常馆自由架常备，自由卧推回归主项位，史密斯降为变式。RIR3回归课；保护销设在胸口高度",
+  "entries": [
+    {
+      "ex": "flat_bench",
+      "sets": [
+        {
+          "w": 60,
+          "reps": 6,
+          "rir": 3,
+          "fail": false,
+          "touched": true
+        },
+        {
+          "w": 60,
+          "reps": 6,
+          "rir": 2,
+          "fail": false,
+          "touched": true
+        },
+        {
+          "w": 60,
+          "reps": 6,
+          "rir": 2,
+          "fail": false,
+          "touched": true
+        }
+      ]
+    },
+    {
+      "ex": "db_row",
+      "sets": [
+        {
+          "w": 25,
+          "reps": 12,
+          "rir": 2,
+          "fail": false,
+          "touched": true
+        },
+        {
+          "w": 25,
+          "reps": 10,
+          "rir": 2,
+          "fail": false,
+          "touched": true
+        },
+        {
+          "w": 25,
+          "reps": 10,
+          "rir": 1,
+          "fail": false,
+          "touched": true
+        }
+      ]
+    },
+    {
+      "ex": "db_incline_press",
+      "sets": [
+        {
+          "w": 20,
+          "reps": 10,
+          "rir": 2,
+          "fail": false,
+          "touched": true
+        },
+        {
+          "w": 20,
+          "reps": 8,
+          "rir": 1,
+          "fail": false,
+          "touched": true
+        },
+        {
+          "w": 20,
+          "reps": 8,
+          "rir": 0,
+          "fail": false,
+          "touched": true
+        }
+      ]
+    },
+    {
+      "ex": "pullup",
+      "sets": [
+        {
+          "w": 0,
+          "reps": 7,
+          "rir": 2,
+          "fail": false,
+          "touched": true
+        },
+        {
+          "w": 0,
+          "reps": 5,
+          "rir": 1,
+          "fail": false,
+          "touched": true
+        },
+        {
+          "w": 0,
+          "reps": 5,
+          "rir": 1,
+          "fail": false,
+          "touched": true
+        }
+      ]
+    },
+    {
+      "ex": "straight_arm_pulldown",
+      "sets": [
+        {
+          "w": 35,
+          "reps": 12,
+          "rir": 2,
+          "fail": false,
+          "touched": true
+        },
+        {
+          "w": 35,
+          "reps": 12,
+          "rir": 2,
+          "fail": false,
+          "touched": true
+        }
+      ]
+    }
+  ]
+}
