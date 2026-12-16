@@ -261,23 +261,22 @@ const FIT_DATA = {
     { date: "2026-12-13", title: "病假休养", rest: true, note: "视验血结果定疗程；卧推课无限期顺延" },
     { date: "2026-12-14", title: "病假休养", rest: true, note: "第二病程恢复中：仅剩轻咳+鼻涕" },
     { date: "2026-12-15", title: "休养+可选轻活动", rest: true, note: "症状未清零不回归；可轻投篮30-40分钟或散步（不跳不冲）；待确认抗生素服用状态" },
-    { date: "2026-12-16", title: "回归待定日", rest: true, note: "若周二症状清零满24h：周三为回归首练日（办周卡+踩点器械）" },
-    { date: "2026-12-17", title: "胸背回归首练（自由卧推版）·新馆首日", note: "环境升级：正常馆自由架常备，自由卧推回归主项位，史密斯降为变式。RIR3回归课；保护销设在胸口高度", exercises: [
+    { date: "2026-12-16", title: "胸背回归首练（自由卧推版）·新馆首日", note: "环境升级：正常馆自由架常备，自由卧推回归主项位，史密斯降为变式。RIR3回归课；保护销设在胸口高度", exercises: [
       { ex: "flat_bench", sets: 3, weight: 60, reps: [6, 6], rir: 3, note: "热身：空杆×15→40×8→50×5；60kg RIR3找回杠轨；保护销胸口高度" },
       { ex: "db_row", sets: 3, weight: 25, reps: [12, 10], rir: 3, note: "助力带" },
       { ex: "db_incline_press", sets: 3, weight: 20, reps: [10, 8], rir: 3, note: "上斜刺激保留，哑铃版" },
       { ex: "pullup", sets: 3, weight: 0, reps: [8, 8], rir: 3, note: "引体回归常驻位：做到还能再拉3个即停；次数做满后下周起负重" },
       { ex: "straight_arm_pulldown", sets: 2, weight: 35, reps: [12, 12], rir: 3 }
     ]},
-    { date: "2026-12-18", title: "休息", rest: true, note: "" },
-    { date: "2026-12-19", title: "腿回归（器械视新馆而定）", note: "有哈克用哈克120×3 RIR3；无哈克直接自由深蹲70×8 RIR3×3（有保护架）；RDL照常", exercises: [
+    { date: "2026-12-17", title: "休息", rest: true, note: "" },
+    { date: "2026-12-18", title: "腿回归（器械视新馆而定）", note: "有哈克用哈克120×3 RIR3；无哈克直接自由深蹲70×8 RIR3×3（有保护架）；RDL照常", exercises: [
       { ex: "hack_squat", sets: 3, weight: 120, reps: [12, 10], rir: 3, note: "若无哈克机：换back_squat 70kg×8 RIR3×3" },
       { ex: "db_rdl", sets: 3, weight: 15, reps: [15, 12], rir: 3, note: "脊柱中立，离心3秒" },
       { ex: "leg_ext", sets: 2, weight: 40, reps: [12, 10], rir: 3 },
       { ex: "calf_raise", sets: 3, weight: 15, reps: [20, 15], rir: 3 }
     ]},
-    { date: "2026-12-20", title: "休息", rest: true, note: "" },
-    { date: "2026-12-21", title: "肩臂回归（轻量）", note: "回归周第三课：推举双顶组+回落组，RIR放宽半档", exercises: [
+    { date: "2026-12-19", title: "休息", rest: true, note: "" },
+    { date: "2026-12-20", title: "肩臂回归（轻量）", note: "回归周第三课：推举双顶组+回落组，RIR放宽半档", exercises: [
       { ex: "db_shoulder_press", sets: 3, weight: 22.5, reps: [8, 8], rir: 2, note: "第1组RIR2、第2组RIR1-2、第3组20kg×10回落" },
       { ex: "lateral_raise", sets: 4, weight: 10, reps: [16, 14], rir: 1 },
       { ex: "reverse_pec_deck", sets: 3, weight: 40, reps: [13, 12], rir: 1, note: "无反向飞鸟机：俯身哑铃反向飞鸟7.5kg" },
