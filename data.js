@@ -239,7 +239,7 @@ const FIT_DATA = {
       { ex: "smith_incline", sets: 3, weight: 22.5, reps: [8, 7], rir: 3, note: "从25回落一档；停顿版照做，RIR3收口" },
       { ex: "db_row", sets: 3, weight: 25, reps: [12, 10], rir: 3, note: "用助力带" },
       { ex: "db_incline_press", sets: 3, weight: 20, reps: [10, 8], rir: 3 },
-      { ex: "lat_pulldown", sets: 3, weight: 40, reps: [10, 9], rir: 3 },
+      { ex: "pullup", sets: 3, weight: 0, reps: [8, 8], rir: 3, note: "引体回归常驻位：做到还能再拉3个即停；次数做满后下周起负重" },
       { ex: "straight_arm_pulldown", sets: 2, weight: 35, reps: [12, 12], rir: 3 }
     ]},
     { date: "2026-12-09", title: "腿回归版（RIR优先）", note: "回归课修正版：RIR3是目标，重量是工具。第一组若低于RIR3→立即降一档（-10kg）重做；锚点教训=昨天22.5×8实为RIR1，病后产能比「回落一档」的预算更低", exercises: [
@@ -266,7 +266,7 @@ const FIT_DATA = {
       { ex: "flat_bench", sets: 3, weight: 60, reps: [6, 6], rir: 3, note: "热身：空杆×15→40×8→50×5；60kg RIR3找回杠轨；保护销胸口高度" },
       { ex: "db_row", sets: 3, weight: 25, reps: [12, 10], rir: 3, note: "助力带" },
       { ex: "db_incline_press", sets: 3, weight: 20, reps: [10, 8], rir: 3, note: "上斜刺激保留，哑铃版" },
-      { ex: "lat_pulldown", sets: 3, weight: 40, reps: [10, 9], rir: 3 },
+      { ex: "pullup", sets: 3, weight: 0, reps: [8, 8], rir: 3, note: "引体回归常驻位：做到还能再拉3个即停；次数做满后下周起负重" },
       { ex: "straight_arm_pulldown", sets: 2, weight: 35, reps: [12, 12], rir: 3 }
     ]},
     { date: "2026-12-18", title: "休息", rest: true, note: "" },
