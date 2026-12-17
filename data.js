@@ -277,14 +277,14 @@ const FIT_DATA = {
     ]},
     { date: "2026-12-19", title: "休息", rest: true, note: "用户无法训练" },
     { date: "2026-12-20", title: "休息", rest: true, note: "用户无法训练" },
-    { date: "2026-12-21", title: "肩臂回归（轻量）", note: "周卡期内（卡至12-22）；距周三卧推5天余量充足", exercises: [
+    { date: "2026-12-21", title: "肩臂回归（轻量）", note: "距周三卧推5天余量充足；进场时办周卡（覆盖至12-24）或次卡", exercises: [
       { ex: "db_shoulder_press", sets: 3, weight: 22.5, reps: [8, 8], rir: 2, note: "第1组RIR2、第2组RIR1-2、第3组20kg×10回落" },
       { ex: "lateral_raise", sets: 4, weight: 10, reps: [16, 14], rir: 1 },
       { ex: "reverse_pec_deck", sets: 3, weight: 40, reps: [13, 12], rir: 1 },
       { ex: "pushdown", sets: 2, weight: 40, reps: [10, 10], rir: 1 },
       { ex: "db_curl", sets: 3, weight: 12.5, reps: [10, 8], rir: 1 }
     ]},
-    { date: "2026-12-22", title: "腿2（哈克+腿弯举·周卡末日）", note: "周卡最后一天；新馆有腿弯举机，腘绳器械位回归", exercises: [
+    { date: "2026-12-22", title: "腿2（哈克+腿弯举）", note: "新馆有腿弯举机，腘绳器械位回归", exercises: [
       { ex: "hack_squat", sets: 3, weight: 110, reps: [12, 10], rir: 3, note: "哈克降为辅助位后的容量课：轻量找回模式" },
       { ex: "leg_curl", sets: 3, weight: 40, reps: [12, 12], rir: 3, note: "新馆腿弯举机：从40重新标定（与旧馆基准无关）" },
       { ex: "calf_raise", sets: 3, weight: 15, reps: [20, 15], rir: 3 }
