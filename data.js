@@ -268,21 +268,21 @@ const FIT_DATA = {
       { ex: "pullup", sets: 3, weight: 0, reps: [8, 8], rir: 3, note: "引体回归常驻位：做到还能再拉3个即停；次数做满后下周起负重" },
       { ex: "straight_arm_pulldown", sets: 2, weight: 35, reps: [12, 12], rir: 3 }
     ]},
-    { date: "2026-12-17", title: "休息", rest: true, note: "" },
-    { date: "2026-12-18", title: "腿回归（自由深蹲主项版）", note: "器械按全有处理：自由深蹲回主位（哈克与史密斯同属旧环境妥协产物，降为辅助）。热身：空杆×12 → 50×8 → 65×5；保护销设深蹲架", exercises: [
+    { date: "2026-12-17", title: "腿回归（自由深蹲主项版·提前）", note: "与周五对调（用户周六日无法训练）：自由深蹲回主位。热身：空杆×12 → 50×8 → 65×5；保护销设深蹲架；练中头胀再现→降级收尾", exercises: [
       { ex: "back_squat", sets: 3, weight: 70, reps: [8, 8], rir: 3, note: "回归课RIR3：找回瓦式呼吸与深度；第一组低于RIR3降65" },
       { ex: "db_rdl", sets: 3, weight: 15, reps: [15, 12], rir: 3, note: "脊柱中立，离心3秒" },
       { ex: "leg_ext", sets: 2, weight: 40, reps: [12, 10], rir: 3 },
       { ex: "calf_raise", sets: 3, weight: 15, reps: [20, 15], rir: 3 }
     ]},
-    { date: "2026-12-19", title: "休息", rest: true, note: "" },
-    { date: "2026-12-20", title: "肩臂回归（轻量）", note: "回归周第三课：推举双顶组+回落组，RIR放宽半档", exercises: [
+    { date: "2026-12-18", title: "肩臂回归（轻量）", note: "从周日提前（周末无法训练）；距周三卧推约55h，间隔成立", exercises: [
       { ex: "db_shoulder_press", sets: 3, weight: 22.5, reps: [8, 8], rir: 2, note: "第1组RIR2、第2组RIR1-2、第3组20kg×10回落" },
       { ex: "lateral_raise", sets: 4, weight: 10, reps: [16, 14], rir: 1 },
-      { ex: "reverse_pec_deck", sets: 3, weight: 40, reps: [13, 12], rir: 1, note: "无反向飞鸟机：俯身哑铃反向飞鸟7.5kg" },
+      { ex: "reverse_pec_deck", sets: 3, weight: 40, reps: [13, 12], rir: 1 },
       { ex: "pushdown", sets: 2, weight: 40, reps: [10, 10], rir: 1 },
       { ex: "db_curl", sets: 3, weight: 12.5, reps: [10, 8], rir: 1 }
-    ]}
+    ]},
+    { date: "2026-12-19", title: "休息", rest: true, note: "用户无法训练" },
+    { date: "2026-12-20", title: "休息", rest: true, note: "用户无法训练" }
   ],
 
   // ===== 历史打卡（种子数据，首次打开自动灌入；此后以手机端为准） =====
