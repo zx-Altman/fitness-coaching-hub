@@ -286,8 +286,8 @@ const FIT_DATA = {
     { date: "2026-12-21", title: "休息/待定", rest: true, note: "若周六肩臂成行则本日休息；若周六落空，肩臂回退至此" },
     { date: "2026-12-22", title: "腿2（哈克+腿弯举）", note: "新馆有腿弯举机，腘绳器械位回归", exercises: [
       { ex: "hack_squat", sets: 3, weight: 110, reps: [12, 10], rir: 3, note: "哈克降为辅助位后的容量课：轻量找回模式" },
-      { ex: "leg_curl", sets: 3, weight: 40, reps: [12, 12], rir: 3, note: "新馆腿弯举机：从40重新标定（与旧馆基准无关）" },
-      { ex: "calf_raise", sets: 3, weight: 15, reps: [20, 15], rir: 3 }
+      { ex: "leg_curl", sets: 3, weight: 40, reps: [12, 10], rir: 3, note: "坐姿腿弯举（12-18已标定40×9 RIR2）：目标三组做满10-12次" },
+      { ex: "calf_raise", sets: 3, weight: 15, reps: [20, 15], rir: 3, note: "史密斯站姿提踵：数据按每边片重（12-18标定10-20/边）" }
     ]}
   ],
 
