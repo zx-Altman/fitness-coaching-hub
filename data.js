@@ -275,15 +275,15 @@ const FIT_DATA = {
       { ex: "leg_ext", sets: 2, weight: 40, reps: [12, 10], rir: 3 },
       { ex: "calf_raise", sets: 3, weight: 15, reps: [20, 15], rir: 3 }
     ]},
-    { date: "2026-12-19", title: "休息", rest: true, note: "用户无法训练" },
-    { date: "2026-12-20", title: "休息", rest: true, note: "用户无法训练" },
-    { date: "2026-12-21", title: "肩臂回归（轻量）", note: "距周三卧推5天余量充足；进场时办周卡（覆盖至12-24）或次卡", exercises: [
+    { date: "2026-12-19", title: "肩臂回归（轻量·暂排）", note: "用户周六可能抽出一天：暂排周六，具体待确认；若周六最终无法训练则本课回退至周一", exercises: [
       { ex: "db_shoulder_press", sets: 3, weight: 22.5, reps: [8, 8], rir: 2, note: "第1组RIR2、第2组RIR1-2、第3组20kg×10回落" },
       { ex: "lateral_raise", sets: 4, weight: 10, reps: [16, 14], rir: 1 },
       { ex: "reverse_pec_deck", sets: 3, weight: 40, reps: [13, 12], rir: 1 },
       { ex: "pushdown", sets: 2, weight: 40, reps: [10, 10], rir: 1 },
       { ex: "db_curl", sets: 3, weight: 12.5, reps: [10, 8], rir: 1 }
     ]},
+    { date: "2026-12-20", title: "休息", rest: true, note: "" },
+    { date: "2026-12-21", title: "休息/待定", rest: true, note: "若周六肩臂成行则本日休息；若周六落空，肩臂回退至此" },
     { date: "2026-12-22", title: "腿2（哈克+腿弯举）", note: "新馆有腿弯举机，腘绳器械位回归", exercises: [
       { ex: "hack_squat", sets: 3, weight: 110, reps: [12, 10], rir: 3, note: "哈克降为辅助位后的容量课：轻量找回模式" },
       { ex: "leg_curl", sets: 3, weight: 40, reps: [12, 12], rir: 3, note: "新馆腿弯举机：从40重新标定（与旧馆基准无关）" },
