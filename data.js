@@ -283,12 +283,29 @@ const FIT_DATA = {
       { ex: "db_curl", sets: 3, weight: 12.5, reps: [10, 8], rir: 1 }
     ]},
     { date: "2026-12-20", title: "休息", rest: true, note: "" },
-    { date: "2026-12-21", title: "休息/待定", rest: true, note: "若周六肩臂成行则本日休息；若周六落空，肩臂回退至此" },
-    { date: "2026-12-22", title: "腿2（哈克+腿弯举）", note: "新馆有腿弯举机，腘绳器械位回归", exercises: [
+    { date: "2026-12-21", title: "休息", rest: true, note: "周六肩臂已练；晨重打卡开始（新周期头号任务）" },
+    { date: "2026-12-22", title: "腿2（哈克+腿弯举）·回归周收官", note: "回归周最后一课；新馆有腿弯举机，腘绳器械位回归", exercises: [
       { ex: "hack_squat", sets: 3, weight: 110, reps: [12, 10], rir: 3, note: "哈克降为辅助位后的容量课：轻量找回模式" },
       { ex: "leg_curl", sets: 3, weight: 40, reps: [12, 10], rir: 3, note: "坐姿腿弯举（12-18已标定40×9 RIR2）：目标三组做满10-12次" },
       { ex: "calf_raise", sets: 3, weight: 15, reps: [20, 15], rir: 3, note: "史密斯站姿提踵：数据按每边片重（12-18标定10-20/边）" }
-    ]}
+    ]},
+    { date: "2026-12-23", title: "休息", rest: true, note: "晨重打卡" },
+    { date: "2026-12-24", title: "胸背（正常强度回归）", note: "回归周结束，RIR回到1-2常态；距上次卧推8天", exercises: [
+      { ex: "flat_bench", sets: 3, weight: 62.5, reps: [6, 5], rir: 2, note: "热身：空杆×15→40×8→50×5；保护销胸口高度" },
+      { ex: "db_row", sets: 3, weight: 25, reps: [12, 10], rir: 2, note: "助力带" },
+      { ex: "db_incline_press", sets: 3, weight: 22.5, reps: [10, 8], rir: 2, note: "回到22.5：双顶组+回落组（第三组可20×10）" },
+      { ex: "pullup", sets: 3, weight: 0, reps: [8, 6], rir: 2, note: "次数重建：目标三组8/7/6（上周7/5/5）" },
+      { ex: "straight_arm_pulldown", sets: 2, weight: 35, reps: [12, 12], rir: 2 }
+    ]},
+    { date: "2026-12-25", title: "休息", rest: true, note: "晨重打卡" },
+    { date: "2026-12-26", title: "肩臂（正常强度）", note: "推举双顶组+回落组；侧平举10kg做满次数", exercises: [
+      { ex: "db_shoulder_press", sets: 3, weight: 22.5, reps: [8, 8], rir: 2, note: "第1组RIR2、第2组RIR1、第3组20kg×10回落组（回落组做满，不跳过）" },
+      { ex: "lateral_raise", sets: 4, weight: 10, reps: [16, 14], rir: 1 },
+      { ex: "reverse_pec_deck", sets: 3, weight: 40, reps: [13, 12], rir: 1 },
+      { ex: "pushdown", sets: 2, weight: 40, reps: [10, 10], rir: 1, note: "护肘2组" },
+      { ex: "db_curl", sets: 3, weight: 12.5, reps: [10, 8], rir: 1 }
+    ]},
+    { date: "2026-12-27", title: "休息", rest: true, note: "晨重打卡；周报日出体重曲线" }
   ],
 
   // ===== 历史打卡（种子数据，首次打开自动灌入；此后以手机端为准） =====
