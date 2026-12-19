@@ -296,7 +296,6 @@ const FIT_DATA = {
       { ex: "leg_curl", sets: 3, weight: 40, reps: [12, 10], rir: 3, note: "坐姿腿弯举（12-18已标定40×9 RIR2）：目标三组做满10-12次" },
       { ex: "calf_raise", sets: 3, weight: 15, reps: [20, 15], rir: 3, note: "史密斯站姿提踵：数据按每边片重（12-18标定10-20/边）" }
     ]},
-    { date: "2026-12-23", title: "休息", rest: true, note: "晨重打卡" },
     { date: "2026-12-24", title: "休息", rest: true, note: "晨重打卡" },
     { date: "2026-12-25", title: "肩臂（正常强度）", note: "推举双顶组+回落组；侧平举10kg做满次数", exercises: [
       { ex: "db_shoulder_press", sets: 3, weight: 22.5, reps: [8, 8], rir: 2, note: "第1组RIR2、第2组RIR1、第3组20kg×10回落组（回落组做满，不跳过）" },
