@@ -291,8 +291,8 @@ const FIT_DATA = {
       { ex: "straight_arm_pulldown", sets: 2, weight: 35, reps: [12, 12], rir: 2 }
     ]},
     { date: "2026-12-22", title: "休息", rest: true, note: "晨重打卡" },
-    { date: "2026-12-23", title: "腿2（哈克+腿弯举）", note: "从周二顺延；新馆腿弯举机腘绳器械位回归", exercises: [
-      { ex: "hack_squat", sets: 3, weight: 110, reps: [12, 10], rir: 3, note: "哈克降为辅助位后的容量课：轻量找回模式" },
+    { date: "2026-12-23", title: "腿2（深蹲容量日）", note: "用户质疑成立+新馆哈克未标定：改为自由深蹲容量日（周三容量/周六强度双日结构）；哈克转为轮换备用", exercises: [
+      { ex: "back_squat", sets: 4, weight: 70, reps: [12, 10], rir: 2, note: "容量日：70kg做10-12次积累深蹲模式次数；热身空杆×12→50×8" },
       { ex: "leg_curl", sets: 3, weight: 40, reps: [12, 10], rir: 3, note: "坐姿腿弯举（12-18已标定40×9 RIR2）：目标三组做满10-12次" },
       { ex: "calf_raise", sets: 3, weight: 15, reps: [20, 15], rir: 3, note: "史密斯站姿提踵：数据按每边片重（12-18标定10-20/边）" }
     ]},
