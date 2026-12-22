@@ -290,12 +290,12 @@ const FIT_DATA = {
       { ex: "pullup", sets: 3, weight: 0, reps: [8, 6], rir: 2, note: "次数重建：目标8/7/6" },
       { ex: "straight_arm_pulldown", sets: 2, weight: 35, reps: [12, 12], rir: 2 }
     ]},
-    { date: "2026-12-22", title: "休息", rest: true, note: "晨重打卡" },
-    { date: "2026-12-23", title: "腿2（深蹲容量日）", note: "用户质疑成立+新馆哈克未标定：改为自由深蹲容量日（周三容量/周六强度双日结构）；哈克转为轮换备用", exercises: [
+    { date: "2026-12-22", title: "腿2（深蹲容量日·提前）", note: "从周三提前（用户定）；距周六强度深蹲96h；午饭后至少隔1.5h开练、午饭少油七分饱（恶心管理）", exercises: [
       { ex: "back_squat", sets: 4, weight: 70, reps: [12, 10], rir: 2, note: "容量日：70kg做10-12次积累深蹲模式次数；热身空杆×12→50×8" },
       { ex: "leg_curl", sets: 3, weight: 40, reps: [12, 10], rir: 3, note: "坐姿腿弯举（12-18已标定40×9 RIR2）：目标三组做满10-12次" },
       { ex: "calf_raise", sets: 3, weight: 15, reps: [20, 15], rir: 3, note: "史密斯站姿提踵：数据按每边片重（12-18标定10-20/边）" }
     ]},
+    { date: "2026-12-23", title: "休息", rest: true, note: "晨重打卡（腿课已提前至周二）" },
     { date: "2026-12-24", title: "休息", rest: true, note: "晨重打卡" },
     { date: "2026-12-25", title: "肩臂（正常强度）", note: "推举双顶组+回落组；侧平举10kg做满次数", exercises: [
       { ex: "db_shoulder_press", sets: 3, weight: 22.5, reps: [8, 8], rir: 2, note: "第1组RIR2、第2组RIR1、第3组20kg×10回落组（回落组做满，不跳过）" },
