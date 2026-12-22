@@ -291,9 +291,9 @@ const FIT_DATA = {
       { ex: "straight_arm_pulldown", sets: 2, weight: 35, reps: [12, 12], rir: 2 }
     ]},
     { date: "2026-12-22", title: "腿2（深蹲容量日·提前）", note: "从周三提前（用户定）；距周六强度深蹲96h；午饭后至少隔1.5h开练、午饭少油七分饱（恶心管理）", exercises: [
-      { ex: "back_squat", sets: 4, weight: 70, reps: [12, 10], rir: 2, note: "容量日：70kg做10-12次积累深蹲模式次数；热身空杆×12→50×8" },
-      { ex: "leg_curl", sets: 3, weight: 40, reps: [12, 10], rir: 3, note: "坐姿腿弯举（12-18已标定40×9 RIR2）：目标三组做满10-12次" },
-      { ex: "leg_curl", sets: 3, weight: 40, reps: [12, 10], rir: 2, note: "坐姿腿弯举40：周腘绳1:1配平（本周蹲日各配3组腘绳）" },
+      { ex: "back_squat", sets: 4, weight: 70, reps: [10, 8], rir: 2, note: "容量日：70×8-10（按12-18实际70×9 RIR2校准；10-12为锚点错误已修正）" },
+      { ex: "db_rdl", sets: 3, weight: 15, reps: [15, 12], rir: 2, note: "哑铃RDL（已修正：此前计划数据漏掉了这个动作）" },
+      { ex: "leg_curl", sets: 3, weight: 40, reps: [12, 10], rir: 2, note: "坐姿腿弯举40：周腘绳配平" },
       { ex: "calf_raise", sets: 3, weight: 15, reps: [20, 15], rir: 3, note: "史密斯站姿提踵：数据按每边片重（12-18标定10-20/边）" }
     ]},
     { date: "2026-12-23", title: "休息", rest: true, note: "晨重打卡（腿课已提前至周二）" },
