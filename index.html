@@ -232,7 +232,7 @@
   <button data-tab="daily"><span class="ico">☀</span>日常</button>
 </div></nav>
 
-<script src="data.js?v=2026-12-18"></script>
+<script src="data.js?v=2026-12-22"></script>
 <script>
 "use strict";
 /* ===== 存储 ===== */
@@ -528,6 +528,17 @@ function renderLogging() {
     const lastW = lp ? parseFloat(lp.text.split(" / ")[0].split("×")[0]) : NaN;
     const tgtW = ent.target ? ent.target.weight : null;
     const wDelta = (tgtW && !isNaN(lastW)) ? Math.round((tgtW - lastW) * 10) / 10 : 0;
+    // 处方能力校验：处方次数/重量超出历史实际能力时红字警示（拦截教练锚点错误）
+    const capWarn = (() => {
+      if (!ent.target || !ent.target.weight) return "";
+      const sets0 = logs.flatMap(l => l.entries.filter(e => e.ex === ent.ex).flatMap(e => e.sets.filter(s => s.reps > 0)));
+      if (!sets0.length) return "";
+      const estMax = sets0.filter(s => (s.w ?? 0) >= ent.target.weight).reduce((m, s) => Math.max(m, s.reps + (s.rir ?? 0)), 0);
+      if (estMax && ent.target.reps[1] > estMax) return `⚠️ 处方目标${ent.target.reps[1]}次 > 该重量历史估算极限${estMax}次（教练核查）`;
+      const maxW = Math.max(...sets0.map(s => s.w ?? 0));
+      if (maxW > 0 && ent.target.weight > maxW * 1.15) return `⚠️ 处方重量${ent.target.weight} > 历史最重${maxW}（跳幅超15%，教练核查）`;
+      return "";
+    })();
     html += `<div class="card">
       <div class="row">
         <div class="grow"><b>${esc(ex.name)}</b> <span class="tag">${ex.equip}</span></div>
@@ -537,6 +548,7 @@ function renderLogging() {
       </div>
       ${lp ? `<div class="sub mono" style="margin:2px 0 4px">上次 ${fmtShort(lp.date)}：${lp.text}</div>` : `<div class="sub" style="margin:2px 0 4px">首次记录</div>`}
       ${ent.target ? `<div class="sub" style="font-size:12px">处方：${ent.target.weight || "自重"}${ex.unit !== "自重" && ent.target.weight ? " " + ex.unit : ""} × ${ent.target.reps[0]}-${ent.target.reps[1]} · RIR${ent.target.rir}${wDelta > 0 ? `　<span style="color:var(--serious)">↑较上次+${wDelta}${ex.unit !== "自重" ? ex.unit : ""}（教练调整）</span>` : ""}${wDelta < 0 ? `　<span style="color:var(--accent)">↓较上次${wDelta}${ex.unit !== "自重" ? ex.unit : ""}（教练调整）</span>` : ""}${tgtW && !isNaN(lastW) && wDelta === 0 ? `　=与上次同重量` : ""}</div>` : ""}
+      ${capWarn ? `<div class="sub" style="font-size:12px;color:var(--serious);margin-top:2px">${capWarn}</div>` : ""}
       ${best ? `<div class="sub mono" style="font-size:12px">历史最佳：${best.w ? best.w + ex.unit : "自重"}×${best.reps}（${fmtShort(best.date)}）</div>` : ""}
     `;
     ent.sets.forEach((s, si) => {
