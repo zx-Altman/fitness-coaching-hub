@@ -1,0 +1,51 @@
+{
+  "id": 1796000000001,
+  "date": "2026-12-24",
+  "title": "Day 4 肩+手臂",
+  "startedAt": "",
+  "finishedAt": "",
+  "note": "教练补录（用户文本提供，未云同步）。回落组未执行，第三组22.5扛到RIR0",
+  "entries": [
+    {
+      "ex": "db_shoulder_press",
+      "sets": [
+        { "w": 22.5, "reps": 8, "rir": 2, "fail": false, "touched": true },
+        { "w": 22.5, "reps": 8, "rir": 1, "fail": false, "touched": true },
+        { "w": 22.5, "reps": 6, "rir": 0, "fail": false, "touched": true }
+      ]
+    },
+    {
+      "ex": "lateral_raise",
+      "sets": [
+        { "w": 10, "reps": 15, "rir": 2, "fail": false, "touched": true },
+        { "w": 10, "reps": 15, "rir": 2, "fail": false, "touched": true },
+        { "w": 10, "reps": 15, "rir": 1, "fail": false, "touched": true },
+        { "w": 10, "reps": 13, "rir": 1, "fail": false, "touched": true }
+      ]
+    },
+    {
+      "ex": "reverse_pec_deck",
+      "sets": [
+        { "w": 40, "reps": 14, "rir": 2, "fail": false, "touched": true },
+        { "w": 40, "reps": 14, "rir": 2, "fail": false, "touched": true },
+        { "w": 40, "reps": 14, "rir": 2, "fail": false, "touched": true }
+      ]
+    },
+    {
+      "ex": "pushdown",
+      "sets": [
+        { "w": 40, "reps": 10, "rir": 2, "fail": false, "touched": true },
+        { "w": 40, "reps": 10, "rir": 2, "fail": false, "touched": true },
+        { "w": 40, "reps": 10, "rir": 0, "fail": false, "touched": true }
+      ]
+    },
+    {
+      "ex": "db_curl",
+      "sets": [
+        { "w": 12.5, "reps": 8, "rir": 2, "fail": false, "touched": true },
+        { "w": 12.5, "reps": 8, "rir": 1, "fail": false, "touched": true },
+        { "w": 12.5, "reps": 8, "rir": 0, "fail": false, "touched": true }
+      ]
+    }
+  ]
+}
