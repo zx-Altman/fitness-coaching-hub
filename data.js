@@ -310,7 +310,36 @@ const FIT_DATA = {
       { ex: "leg_curl", sets: 3, weight: 40, reps: [12, 10], rir: 2, note: "坐姿腿弯举40" },
       { ex: "calf_raise", sets: 3, weight: 15, reps: [20, 15], rir: 2, note: "史密斯站姿提踵（每边片重）" }
     ]},
-    { date: "2026-12-27", title: "休息（深蹲备选日）", rest: true, note: "若周六未能训练，深蹲课挪至今日；晨重打卡；周报日出体重曲线" }
+    { date: "2026-12-27", title: "腿强度日（已执行）", note: "用户实际排期：周四肩臂/周六胸背/周日腿——5练完整周", rest: true },
+    { date: "2026-12-28", title: "Day 1 胸+背", note: "卧推67.5首试（65×6 RIR1已稳两课）；健康观察：晨起咽/头有症状则本日顺延", exercises: [
+      { ex: "flat_bench", sets: 3, weight: 67.5, reps: [5, 4], rir: 2, note: "热身空杆×15→40×8→50×5→60×3；首组低于RIR2回65×6；保护销胸口高度" },
+      { ex: "db_row", sets: 3, weight: 25, reps: [12, 10], rir: 2, note: "助力带" },
+      { ex: "db_incline_press", sets: 3, weight: 22.5, reps: [9, 7], rir: 2, note: "双顶组+回落组：第三组20×10" },
+      { ex: "pullup", sets: 3, weight: 0, reps: [8, 6], rir: 2, note: "带助力带！握力不应限制引体" },
+      { ex: "straight_arm_pulldown", sets: 2, weight: 40, reps: [12, 12], rir: 2 }
+    ]},
+    { date: "2026-12-29", title: "休息", rest: true, note: "晨重打卡" },
+    { date: "2026-12-30", title: "腿容量日", note: "深蹲容量：70×10-12积累模式次数", exercises: [
+      { ex: "back_squat", sets: 4, weight: 70, reps: [10, 8], rir: 2, note: "热身空杆×12→50×8→60×5" },
+      { ex: "db_rdl", sets: 3, weight: 15, reps: [15, 12], rir: 2 },
+      { ex: "leg_curl", sets: 3, weight: 40, reps: [12, 10], rir: 2 },
+      { ex: "calf_raise", sets: 3, weight: 25, reps: [15, 15], rir: 2, note: "史密斯站姿：每边片重（12-27已自升至25/边）" }
+    ]},
+    { date: "2026-12-31", title: "休息", rest: true, note: "跨年夜：睡眠优先；晨重打卡" },
+    { date: "2026-01-01", title: "Day 4 肩+手臂", note: "元旦：推举回落组这次执行——第三组20×10做满，不扛着做穿", exercises: [
+      { ex: "db_shoulder_press", sets: 3, weight: 22.5, reps: [8, 8], rir: 2, note: "第1-2组22.5 RIR2/1；第3组20kg×10 RIR2（回落组做满）" },
+      { ex: "lateral_raise", sets: 4, weight: 10, reps: [16, 14], rir: 1 },
+      { ex: "reverse_pec_deck", sets: 3, weight: 40, reps: [15, 13], rir: 1 },
+      { ex: "pushdown", sets: 2, weight: 40, reps: [10, 10], rir: 1, note: "护肘2组" },
+      { ex: "db_curl", sets: 3, weight: 12.5, reps: [10, 8], rir: 1 }
+    ]},
+    { date: "2026-01-02", title: "休息", rest: true, note: "晨重打卡" },
+    { date: "2026-01-03", title: "自由深蹲（强度日·77.5冲击）", note: "热身空杆×12→50×8→65×5→72.5×3；裁决：首组75×8低于RIR1则不做77.5", exercises: [
+      { ex: "back_squat", sets: 4, weight: 77.5, reps: [8, 6], rir: 2, note: "裁决线：先做75×8一组，RIR≥1才升77.5冲击；组休3分钟掐表" },
+      { ex: "db_rdl", sets: 3, weight: 15, reps: [15, 12], rir: 2 },
+      { ex: "leg_curl", sets: 3, weight: 40, reps: [12, 10], rir: 2 },
+      { ex: "calf_raise", sets: 3, weight: 25, reps: [15, 15], rir: 2 }
+    ]}
   ],
 
   // ===== 历史打卡（种子数据，首次打开自动灌入；此后以手机端为准） =====
