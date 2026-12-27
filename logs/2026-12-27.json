@@ -1,0 +1,51 @@
+{
+  "id": 1796000000003,
+  "date": "2026-12-27",
+  "title": "腿强度日（75达标）",
+  "startedAt": "",
+  "finishedAt": "",
+  "note": "教练补录。深蹲75×8 RIR2×3+75×7 RIR1——强度日基本达标；练前仍有残余头疼/咽不适（12-26起的信号）；附举腿14×3+真空腹15s×3",
+  "entries": [
+    {
+      "ex": "back_squat",
+      "sets": [
+        { "w": 75, "reps": 8, "rir": 2, "fail": false, "touched": true },
+        { "w": 75, "reps": 8, "rir": 2, "fail": false, "touched": true },
+        { "w": 75, "reps": 8, "rir": 2, "fail": false, "touched": true },
+        { "w": 75, "reps": 7, "rir": 1, "fail": false, "touched": true }
+      ]
+    },
+    {
+      "ex": "db_rdl",
+      "sets": [
+        { "w": 15, "reps": 15, "rir": 2, "fail": false, "touched": true },
+        { "w": 15, "reps": 15, "rir": 2, "fail": false, "touched": true },
+        { "w": 15, "reps": 15, "rir": 1, "fail": false, "touched": true }
+      ]
+    },
+    {
+      "ex": "leg_curl",
+      "sets": [
+        { "w": 40, "reps": 10, "rir": 2, "fail": false, "touched": true },
+        { "w": 40, "reps": 10, "rir": 2, "fail": false, "touched": true },
+        { "w": 40, "reps": 10, "rir": 1, "fail": false, "touched": true }
+      ]
+    },
+    {
+      "ex": "calf_raise",
+      "sets": [
+        { "w": 25, "reps": 20, "rir": 2, "fail": false, "touched": true },
+        { "w": 25, "reps": 10, "rir": 2, "fail": false, "touched": true },
+        { "w": 25, "reps": 10, "rir": 2, "fail": false, "touched": true }
+      ]
+    },
+    {
+      "ex": "lying_leg_raise",
+      "sets": [
+        { "w": 0, "reps": 14, "rir": null, "fail": false, "touched": true },
+        { "w": 0, "reps": 14, "rir": null, "fail": false, "touched": true },
+        { "w": 0, "reps": 14, "rir": null, "fail": false, "touched": true }
+      ]
+    }
+  ]
+}
