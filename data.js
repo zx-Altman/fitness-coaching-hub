@@ -39,6 +39,8 @@ const FIT_DATA = {
       cues: ["背挺直，肘贴身拉向腹部", "顶峰挤压1秒", "不靠后仰借力"] },
     { id: "db_row", name: "单臂哑铃划船", equip: "哑铃", unit: "kg/只", primary: "back", secondary: ["二头"],
       cues: ["支撑手撑凳，背部平直不转腰", "肘贴身拉向髋部", "顶峰挤压1秒"] },
+    { id: "v_bar_row", name: "V杠坐姿划船", equip: "绳索", unit: "kg", step: 2.3, primary: "back", secondary: ["二头"],
+      cues: ["V形把手窄握，肘贴身下拉", "拉到下腹部，顶峰收肩胛2秒", "专注背阔中下部收缩，离心3秒"] },
     { id: "t_bar_row", name: "胸垫T杠划船", equip: "器械", unit: "kg", primary: "back", secondary: ["二头"],
       cues: ["胸全程贴实靠垫（腰椎零负荷，周末划船首选）", "肘贴身拉向髋部，顶峰挤压1秒", "下放2秒控制，不甩重量"] },
     { id: "straight_arm_pulldown", name: "直臂下拉", equip: "绳索", unit: "kg", step: 2.3, primary: "back", secondary: [],
@@ -51,6 +53,8 @@ const FIT_DATA = {
       cues: ["肘领先、抬到肩平面即可", "不耸肩", "离心2秒，轻重量高次数"] },
     { id: "pushdown", name: "绳索下压", equip: "绳索", unit: "kg", step: 2.3, primary: "triceps", secondary: [],
       cues: ["肘贴身固定，只有小臂动", "压到底顶峰1秒", "身体不前倾借力"] },
+    { id: "overhead_tricep_ext", name: "绳索头上三头伸展", equip: "绳索", unit: "kg", step: 2.3, primary: "triceps", secondary: [],
+      cues: ["背对绳索架，双手过头握绳", "肘指向前方固定，只小臂屈伸", "拉伸位（手臂过头）是长头最大激活位", "离心3秒"] },
     { id: "db_curl", name: "哑铃弯举", equip: "哑铃", unit: "kg/只", primary: "biceps", secondary: [],
       cues: ["肘固定在身侧", "不晃腰借力", "离心2秒，顶端可外旋强化挤压"] },
     { id: "back_squat", name: "自由杠铃深蹲", equip: "自由", unit: "kg", primary: "legs", secondary: ["核心"],
@@ -333,10 +337,48 @@ const FIT_DATA = {
       { ex: "pushdown", sets: 2, weight: 40, reps: [10, 10], rir: 1, note: "护肘2组" },
       { ex: "db_curl", sets: 3, weight: 12.5, reps: [10, 8], rir: 1 }
     ]},
-    { date: "2026-01-02", title: "休息", rest: true, note: "晨重打卡" },
+    { date: "2026-01-02", title: "胸背第二课（卧推技术日）", note: "补上本周第二胸槽位（周一67.5首试后的技术巩固）；距周一4天半；与周日深蹲为不同肌群连练", exercises: [
+      { ex: "flat_bench", sets: 3, weight: 65, reps: [6, 6], rir: 2, note: "视周一67.5结果调整：周一67.5站住则本日65×6×3全RIR2做质量；周一没站住则本日再试67.5" },
+      { ex: "db_row", sets: 3, weight: 25, reps: [12, 10], rir: 2, note: "助力带" },
+      { ex: "db_incline_press", sets: 3, weight: 22.5, reps: [9, 7], rir: 2, note: "双顶组+回落组" },
+      { ex: "pullup", sets: 3, weight: 0, reps: [8, 6], rir: 2, note: "助力带" },
+      { ex: "straight_arm_pulldown", sets: 2, weight: 40, reps: [12, 12], rir: 2 }
+    ]},
     { date: "2026-01-03", title: "自由深蹲（强度日·77.5冲击）", note: "热身空杆×12→50×8→65×5→72.5×3；裁决：首组75×8低于RIR1则不做77.5", exercises: [
       { ex: "back_squat", sets: 4, weight: 77.5, reps: [8, 6], rir: 2, note: "裁决线：先做75×8一组，RIR≥1才升77.5冲击；组休3分钟掐表" },
       { ex: "db_rdl", sets: 3, weight: 15, reps: [15, 12], rir: 2 },
+      { ex: "leg_curl", sets: 3, weight: 40, reps: [12, 10], rir: 2 },
+      { ex: "calf_raise", sets: 3, weight: 25, reps: [15, 15], rir: 2 }
+    ]},
+    { date: "2026-01-04", title: "休息", rest: true, note: "晨重打卡" },
+    { date: "2026-01-05", title: "胸背第一课（卧推主项日）", note: "卧推渐进日（65或67.5取决于本周表现）+ 上胸加强 + V杠划船首秀", exercises: [
+      { ex: "flat_bench", sets: 3, weight: 67.5, reps: [5, 4], rir: 2, note: "视12-28和01-02两次表现定：65×6稳了→67.5×5-6；67.5已站住→68-70试探；保护销胸口高度" },
+      { ex: "db_incline_press", sets: 3, weight: 22.5, reps: [9, 7], rir: 2, note: "双顶组+回落组：第三组20×10" },
+      { ex: "incline_flye", sets: 3, weight: 12.5, reps: [12, 10], rir: 2, note: "🆕上胸加强（视觉评估滞后）：上斜30°，拉伸位停1秒" },
+      { ex: "v_bar_row", sets: 3, weight: 40, reps: [12, 10], rir: 2, note: "🆕V杠坐姿划船首秀（补背阔中下部收缩）：背阔中下部收缩专注，离心3秒" },
+      { ex: "pullup", sets: 3, weight: 0, reps: [8, 6], rir: 2, note: "助力带" }
+    ]},
+    { date: "2026-01-06", title: "休息", rest: true, note: "晨重打卡" },
+    { date: "2026-01-07", title: "腿容量日", note: "深蹲70×10-12积累模式次数", exercises: [
+      { ex: "back_squat", sets: 4, weight: 70, reps: [10, 8], rir: 2, note: "热身空杆×12→50×8→60×5" },
+      { ex: "db_rdl", sets: 3, weight: 15, reps: [15, 12], rir: 2 },
+      { ex: "leg_curl", sets: 3, weight: 40, reps: [12, 10], rir: 2 },
+      { ex: "calf_raise", sets: 3, weight: 25, reps: [15, 15], rir: 2 }
+    ]},
+    { date: "2026-01-08", title: "休息", rest: true, note: "晨重打卡" },
+    { date: "2026-01-09", title: "肩+手臂（三头长头补强）", note: "🆕绳索头上三头伸展加入——补长头刺激（占三头2/3体积，下压只练到外侧+内侧头）", exercises: [
+      { ex: "db_shoulder_press", sets: 3, weight: 22.5, reps: [8, 8], rir: 2, note: "第1-2组22.5 RIR2/1、第3组20kg×10回落组" },
+      { ex: "lateral_raise", sets: 4, weight: 10, reps: [16, 14], rir: 1 },
+      { ex: "reverse_pec_deck", sets: 3, weight: 40, reps: [13, 12], rir: 1 },
+      { ex: "pushdown", sets: 2, weight: 40, reps: [10, 10], rir: 1, note: "护肘维持2组" },
+      { ex: "overhead_tricep_ext", sets: 3, weight: 20, reps: [12, 10], rir: 2, note: "🆕头上三头伸展首秀：背对绳索架，双手过头握绳，肘固定指前，离心3秒——长头最大拉伸位" },
+      { ex: "db_curl", sets: 3, weight: 12.5, reps: [10, 8], rir: 1 }
+    ]},
+    { date: "2026-01-10", title: "胸背第二课（技术日）+ 深蹲强度日", note: "双主项日：卧推技术巩固 + 深蹲强度（视01-03表现定77.5或75）", exercises: [
+      { ex: "flat_bench", sets: 3, weight: 65, reps: [6, 6], rir: 2, note: "技术日：视01-05结果调整重量" },
+      { ex: "incline_flye", sets: 3, weight: 12.5, reps: [12, 10], rir: 2, note: "上胸拉伸位收尾" },
+      { ex: "v_bar_row", sets: 3, weight: 40, reps: [12, 10], rir: 2, note: "V杠划船第二课" },
+      { ex: "back_squat", sets: 4, weight: 77.5, reps: [8, 6], rir: 2, note: "视01-03裁决结果：77.5冲击或75巩固；组休3分钟掐表" },
       { ex: "leg_curl", sets: 3, weight: 40, reps: [12, 10], rir: 2 },
       { ex: "calf_raise", sets: 3, weight: 25, reps: [15, 15], rir: 2 }
     ]}
