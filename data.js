@@ -333,7 +333,13 @@ const FIT_DATA = {
       { ex: "pushdown", sets: 2, weight: 40, reps: [10, 10], rir: 1, note: "护肘2组" },
       { ex: "db_curl", sets: 3, weight: 12.5, reps: [10, 8], rir: 1 }
     ]},
-    { date: "2026-01-02", title: "休息", rest: true, note: "晨重打卡" },
+    { date: "2026-01-02", title: "胸背第二课（卧推技术日）", note: "补上本周第二胸槽位（周一67.5首试后的技术巩固）；距周一4天半；与周日深蹲为不同肌群连练", exercises: [
+      { ex: "flat_bench", sets: 3, weight: 65, reps: [6, 6], rir: 2, note: "视周一67.5结果调整：周一67.5站住则本日65×6×3全RIR2做质量；周一没站住则本日再试67.5" },
+      { ex: "db_row", sets: 3, weight: 25, reps: [12, 10], rir: 2, note: "助力带" },
+      { ex: "db_incline_press", sets: 3, weight: 22.5, reps: [9, 7], rir: 2, note: "双顶组+回落组" },
+      { ex: "pullup", sets: 3, weight: 0, reps: [8, 6], rir: 2, note: "助力带" },
+      { ex: "straight_arm_pulldown", sets: 2, weight: 40, reps: [12, 12], rir: 2 }
+    ]},
     { date: "2026-01-03", title: "自由深蹲（强度日·77.5冲击）", note: "热身空杆×12→50×8→65×5→72.5×3；裁决：首组75×8低于RIR1则不做77.5", exercises: [
       { ex: "back_squat", sets: 4, weight: 77.5, reps: [8, 6], rir: 2, note: "裁决线：先做75×8一组，RIR≥1才升77.5冲击；组休3分钟掐表" },
       { ex: "db_rdl", sets: 3, weight: 15, reps: [15, 12], rir: 2 },
