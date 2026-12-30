@@ -604,20 +604,32 @@ function renderLogging() {
     html += `</div>`;
   });
 
-  // 腹部收尾：可选折叠区块
+  // 腹部收尾：根据课程类型自动匹配方案
   const coreOpen = localStorage.getItem("fh_core_open") === "1";
+  const hasSquat = active.entries.some(e => e.ex === "back_squat" || e.ex === "hack_squat");
+  const hasBench = active.entries.some(e => e.ex === "flat_bench" || e.ex === "db_incline_press");
+  const hasPress = active.entries.some(e => e.ex === "db_shoulder_press");
+  let corePlan = "";
+  let coreLabel = "";
+  if (hasSquat) {
+    coreLabel = "腹部收尾（腿日轻量版）";
+    corePlan = `1. 真空腹 15秒 ×2组<br>2. 仰卧举腿 ×15 ×1组（轻量）<br><span class="sub" style="font-size:11px">约3分钟 · 深蹲已消耗核心，只做最轻的收尾</span>`;
+  } else if (hasBench) {
+    coreLabel = "腹部收尾（胸背日版）";
+    corePlan = `1. 仰卧踩车 ×20（左右算1次）×2组<br>2. 俯身登山 ×20 ×2组<br><span class="sub" style="font-size:11px">约4分钟 · 旋转+抗伸展</span>`;
+  } else if (hasPress) {
+    coreLabel = "腹部收尾（肩臂日全套）";
+    corePlan = `1. 仰卧举腿 ×15 ×2组<br>2. 真空腹 15秒 ×2组<br>3. 仰卧踩车 ×20（左右算1次）×2组<br>4. 俯身登山 ×20 ×2组<br><span class="sub" style="font-size:11px">约7分钟 · 核心最新鲜，做全套</span>`;
+  } else {
+    coreLabel = "腹部收尾（可选）";
+    corePlan = `1. 仰卧举腿 ×15 ×2组<br>2. 真空腹 15秒 ×2组<br>3. 仰卧踩车 ×20 ×2组<br>4. 俯身登山 ×20 ×2组`;
+  }
   html += `<div class="card" style="margin-top:10px;${coreOpen ? "" : "opacity:.6"}">
     <div class="row" style="cursor:pointer" data-a="core-toggle">
-      <div class="grow"><b style="font-size:14px">腹部收尾（可选）</b> <span class="sub" style="font-size:11px">${coreOpen ? "点击收起" : "点击展开"}</span></div>
+      <div class="grow"><b style="font-size:14px">${coreLabel}</b> <span class="sub" style="font-size:11px">${coreOpen ? "点击收起" : "点击展开"}</span></div>
       <span style="font-size:18px">${coreOpen ? "▾" : "▸"}</span>
     </div>
-    ${coreOpen ? `<div style="margin-top:8px;font-size:13px;line-height:2">
-      1. 仰卧举腿 ×15 ×2组<br>
-      2. 真空腹 15秒 ×2组<br>
-      3. 仰卧踩车 ×20（左右算1次）×2组 🆕<br>
-      4. 俯身登山 ×20 ×2组 🆕<br>
-      <span class="sub" style="font-size:11px">约6-8分钟 · 练完主项后执行 · 可选</span>
-    </div>` : ""}
+    ${coreOpen ? `<div style="margin-top:8px;font-size:13px;line-height:2">${corePlan}</div>` : ""}
   </div>`;
 
   html += `<button class="btn btn-primary btn-block" data-a="finish">完成训练</button>
