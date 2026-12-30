@@ -604,6 +604,22 @@ function renderLogging() {
     html += `</div>`;
   });
 
+  // 腹部收尾：可选折叠区块
+  const coreOpen = localStorage.getItem("fh_core_open") === "1";
+  html += `<div class="card" style="margin-top:10px;${coreOpen ? "" : "opacity:.6"}">
+    <div class="row" style="cursor:pointer" data-a="core-toggle">
+      <div class="grow"><b style="font-size:14px">腹部收尾（可选）</b> <span class="sub" style="font-size:11px">${coreOpen ? "点击收起" : "点击展开"}</span></div>
+      <span style="font-size:18px">${coreOpen ? "▾" : "▸"}</span>
+    </div>
+    ${coreOpen ? `<div style="margin-top:8px;font-size:13px;line-height:2">
+      1. 仰卧举腿 ×15 ×2组<br>
+      2. 真空腹 15秒 ×2组<br>
+      3. 仰卧踩车 ×20（左右算1次）×2组 🆕<br>
+      4. 俯身登山 ×20 ×2组 🆕<br>
+      <span class="sub" style="font-size:11px">约6-8分钟 · 练完主项后执行 · 可选</span>
+    </div>` : ""}
+  </div>`;
+
   html += `<button class="btn btn-primary btn-block" data-a="finish">完成训练</button>
            <div style="height:8px"></div>`;
   return html;
@@ -1207,6 +1223,11 @@ $("#view").addEventListener("click", ev => {
     saveActive(); render(true); return;
   }
   if (a === "fail") { const s = active.entries[i].sets[j]; s.fail = !s.fail; s.touched = true; saveActive(); render(true); return; }
+  if (a === "core-toggle") {
+    const cur = localStorage.getItem("fh_core_open") === "1";
+    localStorage.setItem("fh_core_open", cur ? "0" : "1");
+    render(true); return;
+  }
   if (a === "finish") { finishSession(); return; }
 
   if (a === "detail") { detailId = +el.dataset.id; render(); return; }

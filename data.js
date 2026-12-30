@@ -80,7 +80,11 @@ const FIT_DATA = {
     { id: "lying_leg_raise", name: "仰卧举腿", equip: "自重", unit: "自重", primary: "core", secondary: [],
       cues: ["下背贴地，不塌腰", "下放不触地保持张力", "慢下快收"] },
     { id: "vacuum", name: "站姿真空腹", equip: "自重", unit: "自重", primary: "core", secondary: [],
-      cues: ["呼尽气后收腹吸住15秒", "专注下腹收紧", "空腹练效果最好"] }
+      cues: ["呼尽气后收腹吸住15秒", "专注下腹收紧", "空腹练效果最好"] },
+    { id: "bicycle_crunch", name: "仰卧踩车", equip: "自重", unit: "自重", primary: "core", secondary: [],
+      cues: ["对侧肘碰膝，旋转躯干非手臂", "慢速控制，不猛拉脖子", "左右算1次" ] },
+    { id: "mountain_climber", name: "俯身登山", equip: "自重", unit: "自重", primary: "core", secondary: [],
+      cues: ["平板支撑位，交替提膝到胸口", "核心绷紧不塌腰", "速度适中，控制呼吸" ] }
   ],
 
   // ===== 训练处方（按日期，教练每周更新） =====
@@ -323,20 +327,14 @@ const FIT_DATA = {
       { ex: "straight_arm_pulldown", sets: 2, weight: 40, reps: [12, 12], rir: 2 }
     ]},
     { date: "2026-12-29", title: "休息", rest: true, note: "晨重打卡" },
-    { date: "2026-12-30", title: "腿容量日", note: "深蹲容量：70×10-12积累模式次数", exercises: [
+    { date: "2026-12-30", title: "肩臂（已执行·腿日顺延）", note: "用户实际练了肩臂（反飞45/下压45自主升档）；腿容量日顺延至周三", rest: true },
+    { date: "2026-12-31", title: "腿容量日（补课）", note: "从周二顺延；热身空杆×12→50×8→60×5", exercises: [
       { ex: "back_squat", sets: 4, weight: 70, reps: [10, 8], rir: 2, note: "热身空杆×12→50×8→60×5" },
       { ex: "db_rdl", sets: 3, weight: 15, reps: [15, 12], rir: 2 },
       { ex: "leg_curl", sets: 3, weight: 40, reps: [12, 10], rir: 2 },
-      { ex: "calf_raise", sets: 3, weight: 25, reps: [15, 15], rir: 2, note: "史密斯站姿：每边片重（12-27已自升至25/边）" }
+      { ex: "calf_raise", sets: 3, weight: 25, reps: [15, 15], rir: 2 }
     ]},
-    { date: "2026-12-31", title: "休息", rest: true, note: "跨年夜：睡眠优先；晨重打卡" },
-    { date: "2026-01-01", title: "Day 4 肩+手臂", note: "元旦：推举回落组这次执行——第三组20×10做满，不扛着做穿", exercises: [
-      { ex: "db_shoulder_press", sets: 3, weight: 22.5, reps: [8, 8], rir: 2, note: "第1-2组22.5 RIR2/1；第3组20kg×10 RIR2（回落组做满）" },
-      { ex: "lateral_raise", sets: 4, weight: 10, reps: [16, 14], rir: 1 },
-      { ex: "reverse_pec_deck", sets: 3, weight: 40, reps: [15, 13], rir: 1 },
-      { ex: "pushdown", sets: 2, weight: 40, reps: [10, 10], rir: 1, note: "护肘2组" },
-      { ex: "db_curl", sets: 3, weight: 12.5, reps: [10, 8], rir: 1 }
-    ]},
+    { date: "2026-01-01", title: "休息", rest: true, note: "元旦；肩臂已在12-30提前执行" },
     { date: "2026-01-02", title: "胸背第二课（卧推技术日）", note: "补上本周第二胸槽位（周一67.5首试后的技术巩固）；距周一4天半；与周日深蹲为不同肌群连练", exercises: [
       { ex: "flat_bench", sets: 3, weight: 65, reps: [6, 6], rir: 2, note: "视周一67.5结果调整：周一67.5站住则本日65×6×3全RIR2做质量；周一没站住则本日再试67.5" },
       { ex: "db_row", sets: 3, weight: 25, reps: [12, 10], rir: 2, note: "助力带" },
@@ -350,14 +348,14 @@ const FIT_DATA = {
       { ex: "leg_curl", sets: 3, weight: 40, reps: [12, 10], rir: 2 },
       { ex: "calf_raise", sets: 3, weight: 25, reps: [15, 15], rir: 2 }
     ]},
-    { date: "2026-01-04", title: "休息", rest: true, note: "晨重打卡" },
-    { date: "2026-01-05", title: "胸背第一课（卧推主项日）", note: "卧推渐进日（65或67.5取决于本周表现）+ 上胸加强 + V杠划船首秀", exercises: [
-      { ex: "flat_bench", sets: 3, weight: 67.5, reps: [5, 4], rir: 2, note: "视12-28和01-02两次表现定：65×6稳了→67.5×5-6；67.5已站住→68-70试探；保护销胸口高度" },
-      { ex: "db_incline_press", sets: 3, weight: 22.5, reps: [9, 7], rir: 2, note: "双顶组+回落组：第三组20×10" },
-      { ex: "incline_flye", sets: 3, weight: 12.5, reps: [12, 10], rir: 2, note: "🆕上胸加强（视觉评估滞后）：上斜30°，拉伸位停1秒" },
-      { ex: "v_bar_row", sets: 3, weight: 40, reps: [12, 10], rir: 2, note: "🆕V杠坐姿划船首秀（补背阔中下部收缩）：背阔中下部收缩专注，离心3秒" },
+    { date: "2026-01-04", title: "胸背（周日加课）", note: "用户定周日可练；距12-28胸背已7天全恢复；距01-03深蹲为不同肌群连练", exercises: [
+      { ex: "flat_bench", sets: 3, weight: 67.5, reps: [5, 4], rir: 2, note: "67.5首试（12-28因酸痛未冲）：首组低于RIR2回65×6；保护销胸口高度" },
+      { ex: "db_incline_press", sets: 3, weight: 22.5, reps: [9, 7], rir: 2, note: "双顶组+回落组" },
+      { ex: "incline_flye", sets: 3, weight: 12.5, reps: [12, 10], rir: 2, note: "🆕上胸加强" },
+      { ex: "v_bar_row", sets: 3, weight: 40, reps: [12, 10], rir: 2, note: "🆕V杠坐姿划船首秀" },
       { ex: "pullup", sets: 3, weight: 0, reps: [8, 6], rir: 2, note: "助力带" }
     ]},
+    { date: "2026-01-05", title: "休息", rest: true, note: "胸背已在01-04执行" },
     { date: "2026-01-06", title: "休息", rest: true, note: "晨重打卡" },
     { date: "2026-01-07", title: "腿容量日", note: "深蹲70×10-12积累模式次数", exercises: [
       { ex: "back_squat", sets: 4, weight: 70, reps: [10, 8], rir: 2, note: "热身空杆×12→50×8→60×5" },
