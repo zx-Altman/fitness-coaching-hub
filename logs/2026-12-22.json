@@ -1,0 +1,121 @@
+{
+  "id": 1797941128965,
+  "date": "2026-12-22",
+  "title": "腿2（深蹲容量日·提前）",
+  "startedAt": "11:47",
+  "finishedAt": "20:05",
+  "note": "从周三提前（用户定）；距周六强度深蹲96h；午饭后至少隔1.5h开练、午饭少油七分饱（恶心管理）",
+  "entries": [
+    {
+      "ex": "back_squat",
+      "sets": [
+        {
+          "w": 70,
+          "reps": 8,
+          "rir": 3,
+          "fail": false,
+          "touched": true
+        },
+        {
+          "w": 70,
+          "reps": 10,
+          "rir": 2,
+          "fail": false,
+          "touched": true
+        },
+        {
+          "w": 70,
+          "reps": 9,
+          "rir": 2,
+          "fail": false,
+          "touched": true
+        },
+        {
+          "w": 70,
+          "reps": 8,
+          "rir": 2,
+          "fail": false,
+          "touched": true
+        }
+      ]
+    },
+    {
+      "ex": "leg_curl",
+      "sets": [
+        {
+          "w": 12.8,
+          "reps": 15,
+          "rir": 2,
+          "fail": false,
+          "touched": true
+        },
+        {
+          "w": 12.8,
+          "reps": 15,
+          "rir": 2,
+          "fail": false,
+          "touched": true
+        },
+        {
+          "w": 12.8,
+          "reps": 15,
+          "rir": 2,
+          "fail": false,
+          "touched": true
+        }
+      ]
+    },
+    {
+      "ex": "leg_curl",
+      "sets": [
+        {
+          "w": 40,
+          "reps": 10,
+          "rir": 2,
+          "fail": false,
+          "touched": true
+        },
+        {
+          "w": 40,
+          "reps": 10,
+          "rir": 2,
+          "fail": false,
+          "touched": true
+        },
+        {
+          "w": 40,
+          "reps": 10,
+          "rir": 2,
+          "fail": false,
+          "touched": true
+        }
+      ]
+    },
+    {
+      "ex": "calf_raise",
+      "sets": [
+        {
+          "w": 15,
+          "reps": 20,
+          "rir": 2,
+          "fail": false,
+          "touched": true
+        },
+        {
+          "w": 15,
+          "reps": 20,
+          "rir": 2,
+          "fail": false,
+          "touched": true
+        },
+        {
+          "w": 15,
+          "reps": 20,
+          "rir": 2,
+          "fail": false,
+          "touched": true
+        }
+      ]
+    }
+  ]
+}

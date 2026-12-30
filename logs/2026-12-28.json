@@ -1,0 +1,140 @@
+{
+  "id": 1798450087688,
+  "date": "2026-12-28",
+  "title": "Day 1 胸+背",
+  "startedAt": "16:44",
+  "finishedAt": "17:28",
+  "note": "卧推67.5首试（65×6 RIR1已稳两课）；健康观察：晨起咽/头有症状则本日顺延",
+  "entries": [
+    {
+      "ex": "flat_bench",
+      "sets": [
+        {
+          "w": 60,
+          "reps": 7,
+          "rir": 2,
+          "fail": false,
+          "touched": true
+        },
+        {
+          "w": 65,
+          "reps": 5,
+          "rir": 1,
+          "fail": false,
+          "touched": true
+        },
+        {
+          "w": 65,
+          "reps": 5,
+          "rir": 0,
+          "fail": false,
+          "touched": true
+        },
+        {
+          "w": 65,
+          "reps": 4,
+          "rir": 1,
+          "fail": false,
+          "touched": true
+        }
+      ]
+    },
+    {
+      "ex": "db_row",
+      "sets": [
+        {
+          "w": 25,
+          "reps": 12,
+          "rir": 2,
+          "fail": false,
+          "touched": true
+        },
+        {
+          "w": 25,
+          "reps": 12,
+          "rir": 1,
+          "fail": false,
+          "touched": true
+        },
+        {
+          "w": 25,
+          "reps": 12,
+          "rir": 0,
+          "fail": false,
+          "touched": true
+        }
+      ]
+    },
+    {
+      "ex": "db_incline_press",
+      "sets": [
+        {
+          "w": 22.5,
+          "reps": 9,
+          "rir": 2,
+          "fail": false,
+          "touched": true
+        },
+        {
+          "w": 22.5,
+          "reps": 8,
+          "rir": 1,
+          "fail": false,
+          "touched": true
+        },
+        {
+          "w": 22.5,
+          "reps": 6,
+          "rir": 0,
+          "fail": false,
+          "touched": true
+        }
+      ]
+    },
+    {
+      "ex": "pullup",
+      "sets": [
+        {
+          "w": 0,
+          "reps": 8,
+          "rir": 1,
+          "fail": false,
+          "touched": true
+        },
+        {
+          "w": 0,
+          "reps": 6,
+          "rir": 2,
+          "fail": false,
+          "touched": true
+        },
+        {
+          "w": 0,
+          "reps": 6,
+          "rir": 1,
+          "fail": false,
+          "touched": true
+        }
+      ]
+    },
+    {
+      "ex": "straight_arm_pulldown",
+      "sets": [
+        {
+          "w": 40,
+          "reps": 12,
+          "rir": 1,
+          "fail": false,
+          "touched": true
+        },
+        {
+          "w": 40,
+          "reps": 10,
+          "rir": 1,
+          "fail": false,
+          "touched": true
+        }
+      ]
+    }
+  ]
+}

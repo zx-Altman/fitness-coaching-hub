@@ -1,0 +1,114 @@
+{
+  "id": 1797844605319,
+  "date": "2026-12-21",
+  "title": "胸背（正常强度·提前至周一）",
+  "startedAt": "16:35",
+  "finishedAt": "17:16",
+  "note": "用户定周一练、周二三休；距周六肩臂约48h踩线通过（勿早于上午10点）；晨重打卡开始",
+  "entries": [
+    {
+      "ex": "db_row",
+      "sets": [
+        {
+          "w": 25,
+          "reps": 12,
+          "rir": 2,
+          "fail": false,
+          "touched": true
+        },
+        {
+          "w": 25,
+          "reps": 12,
+          "rir": 1,
+          "fail": false,
+          "touched": true
+        },
+        {
+          "w": 25,
+          "reps": 11,
+          "rir": 1,
+          "fail": false,
+          "touched": true
+        }
+      ]
+    },
+    {
+      "ex": "flat_bench",
+      "sets": [
+        {
+          "w": 60,
+          "reps": 7,
+          "rir": 2,
+          "fail": false,
+          "touched": true
+        },
+        {
+          "w": 65,
+          "reps": 6,
+          "rir": 1,
+          "fail": false,
+          "touched": true
+        },
+        {
+          "w": 65,
+          "reps": 5,
+          "rir": 0,
+          "fail": false,
+          "touched": true
+        }
+      ]
+    },
+    {
+      "ex": "pullup",
+      "sets": [
+        {
+          "w": 0,
+          "reps": 8,
+          "rir": 1,
+          "fail": false,
+          "touched": true
+        },
+        {
+          "w": 0,
+          "reps": 7,
+          "rir": 0,
+          "fail": false,
+          "touched": true
+        },
+        {
+          "w": 0,
+          "reps": 6,
+          "rir": 0,
+          "fail": false,
+          "touched": true
+        }
+      ]
+    },
+    {
+      "ex": "db_incline_press",
+      "sets": [
+        {
+          "w": 22.5,
+          "reps": 8,
+          "rir": 2,
+          "fail": false,
+          "touched": true
+        },
+        {
+          "w": 22.5,
+          "reps": 6,
+          "rir": 1,
+          "fail": false,
+          "touched": true
+        },
+        {
+          "w": 20,
+          "reps": 6,
+          "rir": 1,
+          "fail": false,
+          "touched": true
+        }
+      ]
+    }
+  ]
+}

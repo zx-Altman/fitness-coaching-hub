@@ -1,0 +1,107 @@
+{
+  "id": 1797565951955,
+  "date": "2026-12-18",
+  "title": "腿回归（自由深蹲主项版）",
+  "startedAt": "11:13",
+  "finishedAt": "11:52",
+  "note": "距周三训练48h+。热身：空杆×12 → 50×8 → 65×5；保护销设深蹲架；练中头胀再现→降级收尾",
+  "entries": [
+    {
+      "ex": "back_squat",
+      "sets": [
+        {
+          "w": 70,
+          "reps": 9,
+          "rir": 2,
+          "fail": false,
+          "touched": true
+        },
+        {
+          "w": 75,
+          "reps": 8,
+          "rir": 2,
+          "fail": false,
+          "touched": true
+        },
+        {
+          "w": 75,
+          "reps": 7,
+          "rir": 2,
+          "fail": false,
+          "touched": true
+        }
+      ]
+    },
+    {
+      "ex": "db_rdl",
+      "sets": [
+        {
+          "w": 15,
+          "reps": 15,
+          "rir": 2,
+          "fail": false,
+          "touched": true
+        },
+        {
+          "w": 15,
+          "reps": 15,
+          "rir": 2,
+          "fail": false,
+          "touched": true
+        },
+        {
+          "w": 15,
+          "reps": 15,
+          "rir": 2,
+          "fail": false,
+          "touched": true
+        }
+      ]
+    },
+    {
+      "ex": "leg_ext",
+      "sets": [
+        {
+          "w": 40,
+          "reps": 9,
+          "rir": 2,
+          "fail": false,
+          "touched": true
+        },
+        {
+          "w": 40,
+          "reps": 9,
+          "rir": 2,
+          "fail": false,
+          "touched": true
+        }
+      ]
+    },
+    {
+      "ex": "calf_raise",
+      "sets": [
+        {
+          "w": 10,
+          "reps": 20,
+          "rir": 2,
+          "fail": false,
+          "touched": true
+        },
+        {
+          "w": 20,
+          "reps": 15,
+          "rir": 2,
+          "fail": false,
+          "touched": true
+        },
+        {
+          "w": 20,
+          "reps": 15,
+          "rir": 2,
+          "fail": false,
+          "touched": true
+        }
+      ]
+    }
+  ]
+}

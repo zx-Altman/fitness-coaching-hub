@@ -1,0 +1,133 @@
+{
+  "id": 1796902069796,
+  "date": "2026-12-10",
+  "title": "Day 4 肩+手臂（双顶组+回落组·提前）",
+  "startedAt": "18:45",
+  "finishedAt": "19:27",
+  "note": "与周五对调（用户定周五休息）；回归周第三课，接近正常负荷：推举RIR放宽半档；练中不适即中止",
+  "entries": [
+    {
+      "ex": "db_shoulder_press",
+      "sets": [
+        {
+          "w": 22.5,
+          "reps": 8,
+          "rir": 2,
+          "fail": false,
+          "touched": true
+        },
+        {
+          "w": 22.5,
+          "reps": 7,
+          "rir": 1,
+          "fail": false,
+          "touched": true
+        },
+        {
+          "w": 22.5,
+          "reps": 7,
+          "rir": 0,
+          "fail": false,
+          "touched": true
+        }
+      ]
+    },
+    {
+      "ex": "lateral_raise",
+      "sets": [
+        {
+          "w": 10,
+          "reps": 12,
+          "rir": 3,
+          "fail": false,
+          "touched": true
+        },
+        {
+          "w": 10,
+          "reps": 15,
+          "rir": 1,
+          "fail": false,
+          "touched": true
+        },
+        {
+          "w": 10,
+          "reps": 12,
+          "rir": 1,
+          "fail": false,
+          "touched": true
+        },
+        {
+          "w": 10,
+          "reps": 10,
+          "rir": 0,
+          "fail": false,
+          "touched": true
+        }
+      ]
+    },
+    {
+      "ex": "pushdown",
+      "sets": [
+        {
+          "w": 40,
+          "reps": 12,
+          "rir": 2,
+          "fail": false,
+          "touched": true
+        },
+        {
+          "w": 40,
+          "reps": 11,
+          "rir": 1,
+          "fail": false,
+          "touched": true
+        }
+      ]
+    },
+    {
+      "ex": "reverse_pec_deck",
+      "sets": [
+        {
+          "w": 40,
+          "reps": 13,
+          "rir": 2,
+          "fail": false,
+          "touched": true
+        },
+        {
+          "w": 40,
+          "reps": 13,
+          "rir": 1,
+          "fail": false,
+          "touched": true
+        },
+        {
+          "w": 40,
+          "reps": 12,
+          "rir": 0,
+          "fail": false,
+          "touched": true
+        }
+      ]
+    },
+    {
+      "ex": "db_curl",
+      "sets": [
+        {
+          "w": 12.5,
+          "reps": 9,
+          "rir": 1,
+          "fail": false,
+          "touched": true
+        },
+        {
+          "w": 12.5,
+          "reps": 8,
+          "rir": 1,
+          "fail": false,
+          "touched": true
+        }
+      ]
+    }
+  ]
+}
