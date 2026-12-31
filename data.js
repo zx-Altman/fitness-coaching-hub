@@ -357,9 +357,9 @@ const FIT_DATA = {
     ]},
     { date: "2026-01-05", title: "休息", rest: true, note: "胸背已在01-04执行" },
     { date: "2026-01-06", title: "休息", rest: true, note: "晨重打卡" },
-    { date: "2026-01-07", title: "腿容量日", note: "深蹲70×10-12积累模式次数", exercises: [
-      { ex: "back_squat", sets: 4, weight: 70, reps: [10, 8], rir: 2, note: "热身空杆×12→50×8→60×5" },
-      { ex: "db_rdl", sets: 3, weight: 15, reps: [15, 12], rir: 2 },
+    { date: "2026-01-07", title: "腿容量日", note: "深蹲锁定70不升档（容量日目的=总吨位，升重量是强度日的任务）；RDL渐进至20试探", exercises: [
+      { ex: "back_squat", sets: 4, weight: 70, reps: [10, 10], rir: 2, note: "锁定70：目标是10-12次×4组（12-31用户自主升75导致容量日失效——勿再升）" },
+      { ex: "db_rdl", sets: 3, weight: 20, reps: [12, 12], rir: 2, note: "渐进链15→17.5→20：三组RIR2即达标" },
       { ex: "leg_curl", sets: 3, weight: 40, reps: [12, 10], rir: 2 },
       { ex: "calf_raise", sets: 3, weight: 25, reps: [15, 15], rir: 2 }
     ]},
