@@ -435,7 +435,15 @@ function fallbackCopy(txt) {
 }
 
 /* ===== 视图：今日 ===== */
-function planOf(date) { return FIT_DATA.plans.find(p => p.date === date) || null; }
+function planOf(date) {
+  // 调课覆盖：用户可把未来某天的课调到今天（存 localStorage）
+  const override = localStorage.getItem("fh_plan_swap_" + date);
+  if (override) {
+    const src = FIT_DATA.plans.find(p => p.date === override);
+    if (src) return src;
+  }
+  return FIT_DATA.plans.find(p => p.date === date) || null;
+}
 
 function renderToday() {
   const t = todayStr();
@@ -463,12 +471,14 @@ function renderToday() {
       <div style="font-size:30px;margin-bottom:4px">☾</div>
       <b>今日休息</b>
       ${p.note ? `<div class="sub" style="margin-top:4px">${esc(p.note)}</div>` : ""}
+      <div class="sub" style="margin-top:8px;font-size:12px">想把后面的课调到今天？<br>从下方近期安排中选择</div>
     </div>`;
   } else {
     html += `<div class="card" style="text-align:center;padding:26px 14px">
       <div style="font-size:30px;margin-bottom:4px">☉</div>
       <b>今日无安排</b>
       <div class="sub" style="margin-top:4px">等教练更新 data.js 推送新处方</div>
+      <div class="sub" style="margin-top:8px;font-size:12px">想把后面的课调到今天？<br>从下方近期安排中选择</div>
     </div>`;
   }
 
@@ -478,6 +488,7 @@ function renderToday() {
       `<div class="row" style="padding:7px 0;border-top:1px solid var(--grid)">
         <span class="mono sub" style="min-width:78px">${fmtShort(x.date)} 周${WEEKS[parseD(x.date).getDay()]}</span>
         <span class="grow" ${x.rest ? 'style="color:var(--muted)"' : ""}>${x.rest ? "☾ " : ""}${esc(x.title)}</span>
+        ${(!x.rest && (!p || p.rest)) ? `<button class="btn btn-sm" data-a="swap-plan" data-date="${x.date}" title="把这堂课调到今天">⇄</button>` : ""}
       </div>`).join("") + `</div>`;
   }
   return html;
@@ -1239,6 +1250,18 @@ $("#view").addEventListener("click", ev => {
     const cur = localStorage.getItem("fh_core_open") === "1";
     localStorage.setItem("fh_core_open", cur ? "0" : "1");
     render(true); return;
+  }
+  if (a === "swap-plan") {
+    const srcDate = el.dataset.date;
+    const today = todayStr();
+    if (localStorage.getItem("fh_plan_swap_" + today)) {
+      localStorage.removeItem("fh_plan_swap_" + today);
+      toast("已取消调课");
+    } else {
+      localStorage.setItem("fh_plan_swap_" + today, srcDate);
+      toast("已将 " + fmtShort(srcDate) + " 的课调到今天");
+    }
+    render(); return;
   }
   if (a === "finish") { finishSession(); return; }
 
